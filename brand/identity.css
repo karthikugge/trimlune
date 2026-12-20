@@ -1,0 +1,56 @@
+.brand{position:relative;display:block;width:clamp(150px,13vw,222px);line-height:0;flex-shrink:0}
+.brand svg{display:block;width:100%;height:auto;overflow:visible}
+footer .brand,.menuOpen header .brand{filter:brightness(0) invert(1)}
+.chapterTitle canvas{position:absolute;display:block;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
+.chapterTitle.ready canvas{opacity:1}
+.chapterMark{display:none}
+.chapterTitle.ready .chapterMark{position:absolute;display:block;left:3.1%;top:19%;width:13.78%;height:auto;overflow:visible;pointer-events:none}
+.chapterTitle{position:relative}
+.chapterTitle.ready{color:transparent;aspect-ratio:4.51;line-height:1;display:block;overflow:visible}
+.paper h1.chapterTitle{width:min(100%,570px);margin-left:-1.3%;margin-bottom:25px}
+.paper h1.chapterTitle.ready{font-size:1px}
+.picker h2.chapterTitle{width:min(58%,220px);margin-left:-1.8%}
+.picker h2.chapterTitle.ready{font-size:1px}
+.picker .row:has(.chapterTitle){height:auto;min-height:43px}
+.picker .row>span{white-space:nowrap}
+@media(max-width:860px){
+ .brand{width:142px}
+ footer .brand{width:clamp(110px,31vw,155px)}
+ .paper h1.chapterTitle{max-width:450px}
+}
+@media(max-width:440px){
+ .brand{width:128px}
+ .picker .row>span{font-size:12px}
+}
+
+@media(prefers-reduced-motion:no-preference){
+ .strike .hinge{transform-origin:3px 32px;animation:slateClap 1.05s both}
+ .strike .board{transform-origin:49px 94px;animation:slateImpact 1.05s both}
+ .strike .shutter{transform-origin:49px 67px;animation:slatePlay 1.05s both}
+ .strike .glyph{animation:slateWave .49s var(--delay) both}
+}
+.shutter{transform:scale(0)}
+@keyframes slateClap{
+ 0%,100%{transform:rotate(0)}
+ 0%{animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+ 36%,43%{transform:rotate(-30deg);animation-timing-function:cubic-bezier(.65,0,.9,.45)}
+ 54%{transform:rotate(4deg)}
+ 63%{transform:rotate(-6deg)}
+ 74%{transform:rotate(0)}
+}
+@keyframes slateImpact{
+ 0%,50%,100%{transform:none}
+ 55%{transform:scale(1.045,.89)}
+ 67%{transform:scale(.98,1.045)}
+ 82%{transform:none}
+}
+@keyframes slatePlay{
+ 0%,100%{transform:scale(0)}
+ 26%,54%{transform:scale(1.15)}
+ 75%{transform:scale(0)}
+}
+@keyframes slateWave{
+ 0%,100%{transform:none}
+ 35%{transform:translateY(-14px)}
+ 68%{transform:translateY(3px)}
+}

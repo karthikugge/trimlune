@@ -1,0 +1,98 @@
+/* Editing workspace palette */
+body {
+ --ink:#f7f8f8; --muted:#bbbcc9; --v:#c1afff; --panel:#212229;
+ --line:#ffffff23; --rule:1px solid var(--line);
+ --accent:#bca3ff; --accent-ink:#170f2e; --mint:#7de5c1;
+ color-scheme:dark;color:var(--ink);background:#08090a
+}
+body:before,.pageSurface{background:#101115}
+::selection{background:#c1afff;color:#160d29}
+:focus-visible{outline-color:#d2c3ff}
+header .brand,.chapterTitle canvas,.chapterMark{filter:brightness(0) invert(1)}
+header nav a,#course,header .menuToggle,.compactLinks a{color:#eeeef6}
+header nav a[aria-current],header nav a:hover,#course:hover,.menuToggle:hover{color:#c6b5ff}
+#menu nav a[aria-current]:after{background:#c3aaff}
+.eyebrow{color:#d6ceee}
+.eyebrow i{text-transform:none;background:#16102f;color:#c3aaff}
+.previewFrame .stamp{background:#c7b5ff;color:#161029}
+.monitor{background:#0e0f20;border-color:#353541;box-shadow:0 16px 40px -10px #0008}
+.monitor span{background:#0e0f20}
+.heroActions .go,#complete,.reviewAgain{background:var(--accent);color:var(--accent-ink)}
+.heroActions .go:hover,#complete:hover,.reviewAgain:hover{background:#d2c3ff;color:#170f2e}
+#complete[aria-pressed=true]{background:var(--mint);color:#092e25}
+.heroActions [data-find],.tools button,.searchDays,.arrows>*{color:#f4f3fa;background:#ffffff09;border-color:#ffffff38}
+.heroActions [data-find]:hover,.tools button:hover,.searchDays:hover,.arrows a:hover{color:white;background:#403853;border-color:#b9a3ff}
+.layout article,.layout aside{background:#191a1e;border-color:#ffffff17;box-shadow:0 10px 30px -15px #0006}
+.layout aside{background:#15161a}
+.layout .meta,.layout .stepCount,.picker .progressCount,.legend,small,.legend small,.brief figcaption,.watch p,.pair p,.briefText p,.paper p,.resource p{color:var(--muted)}
+.meta b,.tools button[data-review]{color:#d9ceff;background:#38314d}
+.tools button[data-review]:hover{background:#514367;color:white}
+.layout article section h3:before,.line b{color:var(--accent)}
+.layout .source{background:#2b293b;color:#e3dcf9}
+.layout .source a,.source button,.watch>svg,.brief h5 a,.resource a,.bottom a,.paper>a,.briefJump{color:#cbbaff}
+.watch:hover,.bin a:hover,.layout .source a:hover,.source button:hover,.brief h5 a:hover,.resource a:hover,.bottom a:hover,.paper>a:hover,.briefJump:hover{color:white}
+.layout label{border-color:var(--line);color:#e6e6ed}
+.layout label input{accent-color:var(--mint)}
+.layout label:has(:checked){color:#acbfb9}
+.layout .pair section{background:#342b28}
+.layout .pair section+section{background:#1e3332}
+.layout .pair section:first-child h3,.layout .pair section:first-child h3:before{color:#ffc49d}
+.layout .pair section+section h3,.layout .pair section+section h3:before,.pair .briefJump{color:var(--mint)}
+.pair p{color:#e0dfe7}
+.picker progress,.picker progress::-webkit-progress-bar{background:#393a45}
+.picker progress::-webkit-progress-value{background:var(--mint)}
+.picker progress::-moz-progress-bar{background:var(--mint)}
+.grid a{background:#232529;color:#ececf5;border-color:#ffffff0d}
+.grid .done,.legend i+i{background:#245045;color:#abffdd}
+.legend i+i{background:var(--mint)}
+.grid a[aria-current],.legend i{color:#1b1134;background:var(--accent)}
+.grid a:hover{background:#534777;color:#fff}
+.bin .active i{outline-color:var(--accent)}
+.bin .active,.belt i{color:var(--accent)}
+.timeline{background:#212229}
+.paper .line,.paper .resource{border-color:var(--line)}
+.paper .chips a{background:#2c2a39;border-color:#ffffff20;color:#ddd5ff}
+.paper .chips a:hover,.belt button:hover{background:var(--accent);color:var(--accent-ink)}
+.studioPanel .results a:hover,.studioPanel .results a:focus-visible{color:white}
+.studioPanel button:disabled:hover{color:#e4e3ef}
+@media(max-width:860px){#menu{background:#191921}}
+
+/* A luminous masthead sits above the dark editing surface. */
+body[data-page=day]{--title-ink:#12121b;--warm:#fff96a}
+body[data-page=day]:before{background:linear-gradient(115deg,#dfb2a3,#ffd6a8 32%,#bcb2e1 70%,#a9ebf4);mask-image:linear-gradient(black 55%,transparent 95%)}
+#sky{mask-image:linear-gradient(black 0%,black 54%,transparent 93%)}
+body[data-page=day] :is(.heroCopy,.eyebrow,.menuToggle,.compactLinks a){color:var(--title-ink)}
+body[data-page=day]:not(.menuOpen) header .brand{filter:none}
+body[data-page=day].menuOpen .menuToggle{color:white}
+body[data-page=day] .heroActions .go{background:#12121b;color:#f7f8f8}
+body[data-page=day] .heroActions .go:hover{background:#342456;color:white}
+body[data-page=day] .heroActions [data-find]{color:#15131b;border-color:#13142f52;background:#ffffff42}
+body[data-page=day] .heroActions [data-find]:hover{background:#ffffff97}
+body[data-page=day] .previewFrame .stamp{background:var(--warm);color:#161419}
+body[data-page=day] :is(header,.intro) :focus-visible{outline-color:#5635b3}
+body[data-page=day] .monitor{border-color:#14141b;box-shadow:0 18px 36px -15px #24183766}
+.monitor span{background:#14141b}
+.monitor strong svg{color:#bca3ff}
+.layout article,.layout aside{box-shadow:0 14px 42px -15px #08090a52}
+.grid a[aria-current],.legend i,#complete,.reviewAgain{background:#bca3ff;color:#170c2d}
+#complete[aria-pressed=true]{background:#95e4cf;color:#092c2a}
+.layout .pair section{background:#302622}
+.layout .pair section+section{background:#162b29}
+.layout .source{background:#292339}
+.layout .pair section:first-child h3,.layout .pair section:first-child h3:before{color:#ffd6a8}
+.layout .pair section+section h3,.layout .pair section+section h3:before{color:#a9ebf4}
+.studioPanel{background:#101115}
+.studioPanel .panelTop{background:#15161a}
+.studioPanel .notes{background:#1e1f25}
+.studioPanel .add{background:#bca3ff}
+.studioPanel .screenRow figcaption{background:#232529}
+@media(min-width:861px){
+ body[data-page=day] header :is(nav a,#course){color:var(--title-ink)}
+ body[data-page=day] header :is(nav a,#course):hover{color:#43277b}
+ body[data-page=day] #menu nav a[aria-current]:after{background:#191420}
+}
+@media(max-width:660px){
+ #sky{mask-image:linear-gradient(black 60%,transparent 94%)}
+}
+body:not([data-page=day]) .navDot{filter:brightness(0) invert(1)}
+@media(max-width:860px){body[data-page=day] #menu .navDot{filter:brightness(0) invert(1)}}

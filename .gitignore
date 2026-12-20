@@ -1,0 +1,10 @@
+# Local project notes and artwork sources
+/daily-footage-audit.md
+/daily-task-verification.md
+/brand/*.pdf
+/brand/check.png
+/brand/build.py
+.env
+.env.*
+Thumbs.db
+.DS_Store

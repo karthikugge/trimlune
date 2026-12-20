@@ -1,0 +1,169 @@
+/* Motion and navigation */
+:root{--ease:cubic-bezier(.22,1,.36,1)}
+#menu{display:flex;align-items:center;gap:4vw}
+.menuToggle{display:none}
+nav a,#course{transition:opacity .32s ease,transform .4s var(--ease)}
+nav a:hover,#course:hover{transform:none;text-decoration:none}
+nav [aria-current]:after{transform-origin:left;transition:transform .35s var(--ease)}
+#menu:has(a:focus-visible) a:not(:focus-visible){opacity:.48}
+@media(hover:hover){
+ #menu:has(a:hover) a:not(:hover){opacity:.46}
+ #menu:has(a:hover) [aria-current]:not(:hover):after{transform:scaleX(0)}
+}
+#course svg,.watch>svg,.bottom svg,.resource a svg{transition:transform .45s var(--ease)}
+#course:hover svg,.watch:hover>svg,.resource a:hover svg{transform:translate(4px,-4px)}
+.bottom a:hover svg{transform:translateX(6px)}
+.go:hover{text-decoration:none}
+.go span{display:inline-block}
+.go:is(:hover,:focus-visible) span{animation:pass .55s var(--ease)}
+@keyframes pass{35%{opacity:0;transform:translateY(12px)}36%{opacity:0;transform:translateY(-12px)}100%{opacity:1;transform:none}}
+body:before{background-size:100% 100%,124% 112%,125% 115%,122% 112%,100% 100%;animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{from{background-position:0 0,90% 0,65% 20%,0 0,0 0}to{background-position:0 0,18% 80%,98% 85%,90% 50%,0 0}}
+.intro .word{display:inline-block;animation:rise .78s var(--ease) both;animation-delay:calc(var(--n) * 48ms)}
+@keyframes rise{from{opacity:0;transform:translateY(.5em)}to{opacity:1;transform:none}}
+.intro.enter .go,.intro.enter .stamp{animation:rise .8s .46s var(--ease) backwards}
+.stamp g{transform-origin:80px 80px;transition:rotate .45s var(--ease)}
+.stamp:hover g{rotate:16deg}
+.stamp:hover .loop{animation-play-state:paused}
+.layout article section h3:before,.line b{transition:opacity .2s,transform .38s var(--ease)}
+.layout article section h3,.line{position:relative}
+.layout article section h3:after,.line:before{content:'→';position:absolute;left:0;top:50%;font-size:19px;line-height:1;opacity:0;transform:translate(-12px,-50%);transition:opacity .24s,transform .42s var(--ease)}
+.layout article section:is(:hover,:focus-within) h3:before,.line:is(:hover,:focus-within) b{opacity:0;transform:translateX(9px)}
+.layout article section:is(:hover,:focus-within) h3:after,.line:is(:hover,:focus-within):before{opacity:1;transform:translate(0,-50%)}
+.bin i{transition:transform .6s var(--ease),filter .45s}
+.bin:has(a:hover) a:not(:hover) i{filter:grayscale(1);opacity:.72}
+.bin a:hover i{transform:translateY(-5px) scale(1.035)}
+.target img{transition:transform .9s var(--ease)}
+.target:hover img{transform:scale(1.045)}
+#complete,.grid a{transition:background .25s,color .25s,transform .35s var(--ease)}
+#complete:active,.grid a:active{transform:scale(.93)}
+.brief dialog[open]{animation:show .42s var(--ease)}
+@keyframes show{from{transform:scale(.94);opacity:0}}
+.belt{display:flex;align-items:center;gap:20px;overflow:hidden;margin:45px auto;max-width:100%}
+.belt .window{flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,black 6%,black 94%,transparent)}
+.reel{display:flex;width:max-content;animation:reel 36s linear infinite}
+.reel span{display:flex;gap:4vw;align-items:center;padding-right:4vw;font-size:clamp(26px,3.4vw,62px);letter-spacing:-.05em;white-space:nowrap}
+.reel b{font-weight:500}.reel i{font-size:.65em;font-style:normal}
+@keyframes reel{to{transform:translateX(-50%)}}
+.belt button{width:38px;height:38px;border-radius:50%;border:1px solid;margin-right:5vw;flex:none;font-size:13px}
+.belt button:hover{background:black;color:white;text-decoration:none}
+.paused .reel,.paused:before,.paused .loop,.window:hover .reel{animation-play-state:paused}
+@media(max-width:860px){
+ .head{height:86px;padding:0;flex-wrap:nowrap}
+ .menuToggle{width:44px;height:44px;padding:8px;margin-left:-8px;display:grid;align-content:center;gap:5px;z-index:12;position:relative}
+ .menuToggle i{background:currentColor;height:2px;width:27px;transition:transform .4s var(--ease),opacity .22s}
+ .brand{z-index:12;position:relative;transition:color .25s}
+ #menu{position:fixed;inset:0;z-index:11;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,5vh,54px);background:#050505;color:white;visibility:hidden;opacity:0;pointer-events:none;transition:opacity .34s,visibility 0s .35s;overflow-y:auto;padding:90px 0 35px}
+ #menu nav{display:flex;flex-direction:column;gap:inherit;width:auto;order:0}
+ #menu a,#menu #course{color:#fff;font-size:19px;min-height:34px;transform:translateY(18px);opacity:0;transition:opacity .17s,transform .3s}
+ #menu a:after{background:white}
+ .menuOpen{overflow:hidden}
+ .menuOpen #menu{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .35s,visibility 0s}
+ .menuOpen #menu a,.menuOpen #menu #course{opacity:1;transform:none;transition:opacity .4s,transform .58s var(--ease);transition-delay:calc(.08s + var(--n,4)*.045s)}
+ #menu a:nth-child(1){--n:0}#menu a:nth-child(2){--n:1}#menu a:nth-child(3){--n:2}#menu a:nth-child(4){--n:3}
+ .menuOpen .brand,.menuOpen .menuToggle{color:#fff}
+ .menuOpen .menuToggle i:first-child{transform:translateY(7px) rotate(45deg)}
+ .menuOpen .menuToggle i:nth-child(2){opacity:0}
+ .menuOpen .menuToggle i:last-child{transform:translateY(-7px) rotate(-45deg)}
+ .intro{padding-top:15px}
+}
+@media(prefers-reduced-motion:reduce){.belt{display:none}.intro .word{transform:none}}
+
+
+/* Shared masthead, page transition surface and footer navigation */
+body{isolation:isolate}
+.pageSurface{position:fixed;inset:0;background:white;pointer-events:none;z-index:-1;opacity:0}
+body:not([data-page="day"]) .pageSurface{opacity:1}
+body:before{z-index:-2}
+header{position:relative;z-index:3}
+nav a{position:relative}
+nav [aria-current]:after{content:none}
+#menu nav a:after,footer nav a:after{
+ content:"";position:absolute;width:6px;height:6px;left:50%;bottom:-9px;
+ border-radius:50%;background:currentColor;transform:translateX(-50%) scale(0);
+ opacity:0;transition:opacity .21s,transform .36s var(--ease)
+}
+#menu nav a[aria-current]:after,footer nav a[aria-current]:after{
+ transform:translateX(-50%) scale(1);opacity:1;transform-origin:center
+}
+#menu:has(a:hover) nav [aria-current]:not(:hover):after{transform:translateX(-50%) scale(1)}
+footer{
+ display:block;color:white;padding:clamp(64px,8vw,140px) 0 clamp(52px,6vw,105px);
+ background:radial-gradient(ellipse at 87% 0%,#0e3934,transparent 64%),
+ radial-gradient(ellipse at 14% 110%,#432c12,transparent 65%),
+ linear-gradient(145deg,#10172f,#121118 60%,#342036)
+}
+.footHead,.footInfo{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.footHead{padding-bottom:clamp(40px,5vw,90px);border-bottom:1px solid #ffffffbc}
+.footInfo{padding-top:36px;font-size:15px;flex-wrap:wrap}
+footer a,footer nav a,footer a:hover,footer nav a[aria-current]{color:#fff;text-decoration:none}
+footer a:focus-visible{outline-color:white}
+footer nav{align-items:center;height:auto}
+footer nav a{transition:opacity .32s ease}
+footer nav a:hover{transform:none}
+footer a.footCourse svg{display:block;width:16px}
+footer nav a.footCourse:after{content:none}
+footer nav:has(a:focus-visible) a:not(:focus-visible){opacity:.5}
+@media(hover:hover){footer nav:has(a:hover) a:not(:hover){opacity:.5}}
+.footInfo a:hover{text-decoration:underline}
+@media(max-width:860px){
+ .footHead{align-items:flex-start;gap:34px}
+ footer nav{width:auto;order:0;flex-direction:column;gap:24px;align-items:flex-start}
+ footer nav a{font-size:17px}
+ footer .brand{position:static;z-index:auto;white-space:nowrap}
+ #menu nav a:after{bottom:-3px}
+ footer nav a:after{bottom:-6px}
+ .footInfo{font-size:14px}
+}
+@media(prefers-reduced-motion:no-preference){
+ nav a[aria-current]:after{animation:dotIn .38s var(--ease)}
+}
+@keyframes dotIn{0%{opacity:0;transform:translateX(-50%) scale(.2)}70%{opacity:1;transform:translateX(-50%) scale(1.24)}}
+footer nav a[aria-current]::after{content:"";background:#fff;display:block;z-index:1}
+#menu nav a[aria-current]::after{background:currentColor}
+h1[tabindex="-1"]:focus{outline:none}
+
+/* The mesh reacts to pointer movement without translating any text. */
+#sky,#dusk,.burst,.navDot{pointer-events:none;display:block;position:absolute}
+#sky{inset:0 0 auto;z-index:-2;width:100%;height:max(900px,112vh);mask-image:linear-gradient(#000 0%,#000 40%,transparent 98%)}
+.painted:before{display:none}
+footer{isolation:isolate;position:relative}
+#dusk{inset:0;z-index:-1;width:100%;height:100%;opacity:.84}
+.burst{position:fixed;z-index:20}
+nav.tracking{position:relative}
+.navDot{inset:-20px;width:calc(100% + 40px);height:calc(100% + 40px)}
+#menu nav.tracking a:after,footer nav.tracking a:after,nav.compactLinks a:after{display:none!important}
+nav.tracking a{transition:opacity .32s ease,transform .35s var(--ease);will-change:transform}
+nav.tracking a:hover{transform:translateY(-2px)}
+#menu nav.tracking a:hover{transform:translateY(-2px)}
+nav.compactLinks{display:none}
+.menuOpen .compactLinks{visibility:hidden}
+@media(max-width:860px){
+ .head{height:75px}
+ nav.compactLinks{display:flex;gap:0;height:auto;margin:0 auto 25px;justify-content:space-between}
+ .compactLinks a{font-size:clamp(12px,3.45vw,16px);padding:5px 0}
+ .compactLinks a[aria-current]{font-weight:650}
+ .compactLinks:has(a:hover) a:not(:hover){opacity:.48}
+ .intro{padding-top:19px}
+ #menu{transition:opacity .45s,visibility 0s .48s,clip-path .48s var(--ease);clip-path:inset(0 0 100% 0)}
+ .menuOpen #menu{clip-path:inset(0);transition:clip-path .63s cubic-bezier(.76,0,.18,1),opacity .2s}
+ .menuOpen #menu a,.menuOpen #menu #course{transition-delay:calc(.21s + var(--n,4)*.062s)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .stamp .slate{transform-origin:51px 68px;animation:clack 4.2s ease-in-out infinite}
+ @keyframes clack{0%,32%,100%{transform:rotate(0)}12%{transform:rotate(-22deg)}19%,24%{transform:rotate(15deg)}}
+ .stamp:hover .slate{animation-duration:1.05s}
+ .paused .stamp .slate{animation-play-state:paused}
+ .intro .word{animation-duration:.82s;animation-delay:calc(var(--n)*64ms)}
+ .intro.enter .go,.intro.enter .stamp{animation-delay:.58s}
+ .layout label{transition:color .25s,transform .28s var(--ease)}
+ .layout label:hover{transform:translateX(4px)}
+ .layout label:has(:checked) input{animation:tick .38s var(--ease)}
+ @keyframes tick{50%{transform:scale(1.35)}}
+ .grid a{transition:background .25s,color .25s,transform .38s var(--ease)}
+ .grid a:hover{transform:translateY(-3px)}
+}
+@media(max-width:440px){
+ .navDot{clip-path:inset(0 5px)}
+ header{overflow-x:clip;overflow-y:visible}
+}

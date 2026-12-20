@@ -1,0 +1,1379 @@
+{
+  "course": {
+    "title": "Adobe Premiere Pro Masterclass: Video Editing in Premiere",
+    "author": "Phil Ebiner / Video School",
+    "url": "https://www.udemy.com/course/adobe-premiere-pro-video-editing/",
+    "surveyDate": "2026-12-20",
+    "updated": "November 2026",
+    "level": "All levels",
+    "lectures": 255,
+    "hours": 17.5,
+    "language": "English",
+    "captions": true
+  },
+  "scope": "Based on the supplied 20 December 2026 survey of the Udemy overview and syllabus headings. This is not a lecture-by-lecture review. Neither ZIP was inspected. Section labels summarize topics. The schedule, time budgets, exercises and film ideas are independent recommendations.",
+  "research": [
+    [
+      "What the course covers",
+      "The overview describes an all-levels course with hands-on editing. It calls for Premiere Pro to be installed and prefers CC. Practice video and audio are provided. Two useful anchors are a one-minute documentary with supplied footage and a promo-video exercise. They pose different editorial questions. A documentary needs a clear sequence of events, while a promo needs an idea a viewer can grasp quickly. This plan keeps both formats and asks you to film your own documentary so you can return for missing shots."
+    ],
+    [
+      "Getting the media ready",
+      "Section 1, lesson 2 links to two Google Drive downloads. Premiere Pro Course Resources.zip (408.5 MB) is the starting resource. Sections 19–23 – Sourdough Bread Project.zip (428.3 MB) accompanies the advanced block. Access them through the course. Lessons 3–4 cover download and import, version issues, offline media and fonts. Budget extra time for extraction and keep the folder structure stable. The survey does not establish redistribution rights. Use original or cleared media for public work."
+    ],
+    [
+      "Why the first draft comes early",
+      "The syllabus introduces a crash course before it separates workspace, ingest and trimming. A short first export makes that order useful. If the exported clip is silent, you have a concrete problem to trace through the timeline. Days 4–7 repeat the workflow on a real subject and add control over timing. The same gesture cut twice at different speeds gives you a direct way to judge whether a trim changes meaning."
+    ],
+    [
+      "From a sequence to a story",
+      "Sections 7–13 bring framing, transitions, sound, text, captions, color and export together. The plan spends two days on sound because a clean voice recording and a convincing mix solve different problems. A transcript can help shorten a quote, but a listen without picture will reveal an unnatural breath. The day 16 draft tests these decisions together while there is still time to replace footage."
+    ],
+    [
+      "A controlled color comparison",
+      "Section 12 and section 24 offer two points of entry into color. Start with technical consistency. Match two views of one object, then watch the cut rather than judging isolated stills. Next hold the edit constant and vary only the grade. If a warm version feels inviting but loses the texture of the object, soften the adjustment. For log samples, establish the source and display conversion before drawing conclusions about contrast. Keep camera evaluation files in a separate test sequence."
+    ],
+    [
+      "How to ration advanced work",
+      "At 17.5 hours over 30 days, the catalog averages 35 minutes of video per day before practice. Actual section runtimes were not established. Treat watch prompts as selections, budget roughly 20–40 minutes for viewing and 30–60 for editing, and allow longer for shoots and exports. Sections 14–25 lend themselves to short experiments. Compare an effect with a clean cut and keep it only when the action becomes clearer or the mood more deliberate. Consult section 26 as needed and reserve section 27 for older versions."
+    ],
+    [
+      "What counts as finished",
+      "The final days return to earlier sections instead of adding techniques. Picture lock prevents timing changes from invalidating caption and sound work. Test the story muted, test the dialogue without picture and play the exported file away from the timeline. A viewer should be able to describe the transformation, read the captions and hear the key line. Save the source log and reopen the archive before considering the challenge complete. These are proposed checks, not measured course outcomes."
+    ]
+  ],
+  "sections": [
+    {
+      "section": 1,
+      "topic": "Introduction",
+      "optional": false
+    },
+    {
+      "section": 2,
+      "topic": "Crash course",
+      "optional": false
+    },
+    {
+      "section": 3,
+      "topic": "AI tools and latest features",
+      "optional": false
+    },
+    {
+      "section": 4,
+      "topic": "Projects and workspace",
+      "optional": false
+    },
+    {
+      "section": 5,
+      "topic": "Importing, bins and sequences",
+      "optional": false
+    },
+    {
+      "section": 6,
+      "topic": "Cuts, trims and timeline",
+      "optional": false
+    },
+    {
+      "section": 7,
+      "topic": "Scale, position, opacity and crop",
+      "optional": false
+    },
+    {
+      "section": 8,
+      "topic": "Video and audio transitions",
+      "optional": false
+    },
+    {
+      "section": 9,
+      "topic": "Audio, Essential Sound, music and effects",
+      "optional": false
+    },
+    {
+      "section": 10,
+      "topic": "Titles, text, motion graphics and credits",
+      "optional": false
+    },
+    {
+      "section": 11,
+      "topic": "Captions, subtitles, transcripts and text-based editing",
+      "optional": false
+    },
+    {
+      "section": 12,
+      "topic": "Color correction and grading",
+      "optional": false
+    },
+    {
+      "section": 13,
+      "topic": "Export settings and Media Encoder",
+      "optional": false
+    },
+    {
+      "section": 14,
+      "topic": "Stabilization, tracking, blur and animation",
+      "optional": false
+    },
+    {
+      "section": 15,
+      "topic": "Speed, slow motion and ramps",
+      "optional": false
+    },
+    {
+      "section": 16,
+      "topic": "Travel styling, overlays, glitch and zoom",
+      "optional": false
+    },
+    {
+      "section": 17,
+      "topic": "Green screen and Ultra Key",
+      "optional": false
+    },
+    {
+      "section": 18,
+      "topic": "Vertical video and Auto Reframe",
+      "optional": false
+    },
+    {
+      "section": 19,
+      "topic": "Advanced-section resources",
+      "optional": false
+    },
+    {
+      "section": 20,
+      "topic": "Proxies, multicam, nesting and workflow",
+      "optional": false
+    },
+    {
+      "section": 21,
+      "topic": "Text reveals, film looks and VHS",
+      "optional": false
+    },
+    {
+      "section": 22,
+      "topic": "Zooms, masks, blend modes and split screens",
+      "optional": false
+    },
+    {
+      "section": 23,
+      "topic": "Stock footage, templates and music",
+      "optional": false
+    },
+    {
+      "section": 24,
+      "topic": "Advanced color grading and cinematic looks",
+      "optional": false
+    },
+    {
+      "section": 25,
+      "topic": "Nike-style split-screen ad project",
+      "optional": false
+    },
+    {
+      "section": 26,
+      "topic": "Terminology, codecs, frame rates and proxies",
+      "optional": false
+    },
+    {
+      "section": 27,
+      "topic": "Classic tutorials for older versions (optional)",
+      "optional": true
+    },
+    {
+      "section": 28,
+      "topic": "Conclusion and next steps",
+      "optional": false
+    }
+  ],
+  "footage": [
+    {
+      "id": 0,
+      "name": "Coffee pour",
+      "url": "https://www.pexels.com/video/pouring-coffee-into-a-mug-6962236/",
+      "use": "Import the pour alongside two phone shots and reopen the project to check all three links.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 1,
+      "name": "First sip",
+      "url": "https://www.pexels.com/video/person-drinking-coffee-in-a-cup-6337005/",
+      "use": "Cut from the pour to this sip. Trim the gap between the two gestures.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 2,
+      "name": "Latte art",
+      "url": "https://www.pexels.com/video/barista-creates-perfect-latte-art-in-cup-38694343/",
+      "use": "Find the moment the pattern takes shape. Compare manual markers with any available search feature.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 3,
+      "name": "Pottery wheel",
+      "url": "https://www.pexels.com/video/a-potter-is-making-a-clay-pot-on-a-wheel-28000740/",
+      "use": "Create a reference bin for this process shot and plan your own wide, action and detail coverage.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 4,
+      "name": "Carpenter at work",
+      "url": "https://www.pexels.com/video/wood-man-construction-working-4480443/",
+      "use": "Set In and Out points around the cut in the board and add it to a practice selects reel.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 5,
+      "name": "Tying a shoelace",
+      "url": "https://www.pexels.com/video/a-person-tying-a-shoelace-and-folding-pants-8992070/",
+      "use": "Use a cropped copy as a second angle and cut mid-pull without repeating the movement.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 6,
+      "name": "Packing a suitcase",
+      "url": "https://www.pexels.com/video/woman-packing-his-clothes-in-the-luggage-7429300/",
+      "use": "Build rushed and unhurried versions from the same packing gestures.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 7,
+      "name": "Opening a door",
+      "url": "https://www.pexels.com/video/person-opening-the-door-7646797/",
+      "use": "Align the doorway with your street shot and crop the edges for a match cut.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 8,
+      "name": "Rush-hour traffic",
+      "url": "https://www.pexels.com/video/busy-city-highway-traffic-at-rush-hour-31115112/",
+      "use": "Use the highway as the second location. Introduce your own traffic ambience before the picture changes.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 9,
+      "name": "Workshop craft",
+      "url": "https://www.pexels.com/video/a-craftsman-working-in-a-workshop-2480790/",
+      "use": "Record your own voice describing a tool and cover a pause with this workshop insert.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 10,
+      "name": "Chopping vegetables",
+      "url": "https://www.pexels.com/video/cutting-vegetables-outdoors-7009958/",
+      "use": "Record a tap for each knife movement and build a rhythm underneath your voice.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 11,
+      "name": "Street portrait",
+      "url": "https://www.pexels.com/video/man-in-dreadlocks-standing-in-street-at-traffic-lights-10352444/",
+      "use": "Position a location title beside the face. Avoid inventing names or endorsements.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 12,
+      "name": "Interview framing",
+      "url": "https://www.pexels.com/video/woman-being-interviewed-7857464/",
+      "use": "Use this as a layout test for captions near a face. Transcribe your own speech separately and never attribute it to the person shown.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 13,
+      "name": "Sunlit street",
+      "url": "https://www.pexels.com/video/sunlit-urban-street-with-trees-at-sunrise-33472428/",
+      "use": "Compare tree shadows and bright pavement on the waveform. Match a second street view to this frame.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 14,
+      "name": "Mountain sunrise",
+      "url": "https://www.pexels.com/video/sunrise-over-a-mountain-range-7964457/",
+      "use": "Grade two copies warm and cool. Preserve the light on the ridges and compare with the neutral original. For a separate log test see ARRI below.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 15,
+      "name": "Kneading dough",
+      "url": "https://www.pexels.com/video/artisan-bread-dough-kneading-in-kitchen-29980691/",
+      "use": "Try a cutaway over a spoken description in a duplicate documentary sequence. Check timing after export.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 16,
+      "name": "Night walk",
+      "url": "https://www.pexels.com/video/night-stroll-through-bustling-city-streets-35659519/",
+      "use": "Test stabilization on walking movement and track a blur over a bright detail.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 17,
+      "name": "Cyclists on the road",
+      "url": "https://www.pexels.com/video/two-people-riding-bicycles-in-an-empty-road-3111466/",
+      "use": "Inspect frame rate before ramping the passing bikes. Check for repeated frames.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 18,
+      "name": "City skyline",
+      "url": "https://www.pexels.com/video/city-skyline-6971040/",
+      "use": "Place the skyline under your keyed miniature and match the direction of light.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 19,
+      "name": "City crossing",
+      "url": "https://www.pexels.com/video/footage-of-a-pedestrian-crossing-in-the-city-4834901/",
+      "use": "Follow one pedestrian across a vertical crop and correct the framing by hand.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 20,
+      "name": "Folding paper",
+      "url": "https://www.pexels.com/video/person-doing-paper-origami-8034274/",
+      "use": "Make a proxy and sync a cropped second angle to a fold. Switch angles at the crease.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 21,
+      "name": "Passing bus",
+      "url": "https://www.pexels.com/video/a-bus-passing-by-the-street-3999359/",
+      "use": "Use the edge of the bus to reveal a masked street title.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 22,
+      "name": "Breakfast table",
+      "url": "https://www.pexels.com/video/video-of-food-on-the-table-6957953/",
+      "use": "Crop one side of the table against your own coffee shot. Match the tabletop across the seam.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 23,
+      "name": "Bicycle wheel",
+      "url": "https://www.pexels.com/video/bicycle-wheel-856200/",
+      "use": "Pair a wheel rotation with a footstep for a split-screen promo. Check for logos before sharing.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 24,
+      "name": "Woodworking",
+      "url": "https://www.pexels.com/video/artisan-crafting-wood-in-workshop-35323776/",
+      "use": "Shape contrast around the wood grain and hands. Compare with your neutral correction before applying a look to your film.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 25,
+      "name": "Waiting with a clock",
+      "url": "https://www.pexels.com/video/woman-holding-clock-and-waiting-for-midnight-6225265/",
+      "use": "Try a brief clock cutaway in a duplicate sequence to suggest delay. Compare it with a pause on the subject.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 26,
+      "name": "Wrapping finished pottery",
+      "url": "https://www.pexels.com/video/couple-wrapping-the-finished-clay-products-5329917/",
+      "use": "Practice ending on a decisive gesture. Test three final frames before locking your own ending.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 27,
+      "name": "Sewing machine",
+      "url": "https://www.pexels.com/video/woman-sewing-using-a-modern-singer-sewing-machine-3846467/",
+      "use": "Sync recorded machine noise to the needle, lower it under your voice and add a sound caption.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 28,
+      "name": "Glassworking flame",
+      "url": "https://www.pexels.com/video/making-a-ring-glass-7518828/",
+      "use": "Stress-test highlight detail on the flame in two exports. Inspect the files separately from your film.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 29,
+      "name": "Artist reviewing a painting",
+      "url": "https://www.pexels.com/video/artist-examining-his-painting-6214507/",
+      "use": "Screen this as a comparison ending. Ask what the viewer understands from a reaction shot, then assess your own final frame.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/",
+      "provider": "Pexels"
+    },
+    {
+      "id": 30,
+      "name": "Pexels · Coffee",
+      "url": "https://www.pexels.com/search/videos/coffee/",
+      "use": "Build a process sequence from a wide view, hands and a pour. For finishing days use these only as optional insert tests.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/"
+    },
+    {
+      "id": 31,
+      "name": "Pexels · City",
+      "url": "https://www.pexels.com/search/videos/city/",
+      "use": "Pick street shots with movement in the same direction. Compare sun and shade, track a sign or crop a vertical version.",
+      "conditions": "Free downloads and edits under the Pexels license. Attribution is optional. No implied endorsement, offensive depiction of identifiable people, resale of unaltered copies or stock redistribution. Check third-party rights.",
+      "terms": "https://www.pexels.com/license/"
+    },
+    {
+      "id": 32,
+      "name": "Cinestudy · Compression of Time",
+      "url": "https://cinestudy.org/2019/10/29/edit-challenge-compression-of-time-in-the-edit/",
+      "use": "Follow the high-resolution footage link for a preparation scene. Cut it twice, once for urgency and once for suspense.",
+      "conditions": "The challenge offers raw footage for editing. For uploads include #Cinestudy and complete credits on screen or in the description. Check the original post for credits and scope before sharing.",
+      "terms": "https://cinestudy.org/2019/10/29/edit-challenge-compression-of-time-in-the-edit/"
+    },
+    {
+      "id": 33,
+      "name": "ARRI · Camera samples",
+      "url": "https://www.arri.com/en/learn/camera-systems/camera-sample-footage-reference-image",
+      "use": "Look for AMIRA ProRes footage and check the Log C or Rec.709 designation. Compare conversions, match shots or test proxies on a large file.",
+      "conditions": "ARRI supplies these for workflow evaluation. Use privately for tests. No publication or stock rights assumed. Frame.io downloads can be large. Choose a compatible format.",
+      "terms": "https://www.arri.com/en/learn/camera-systems/camera-sample-footage-reference-image"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "phase": "Foundations",
+      "title": "Set up your editing workspace",
+      "sections": [
+        1
+      ],
+      "watch": "Start with lesson 2 for resources. Use lessons 3–4 for download, import, version, offline media or font issues.",
+      "practice": [
+        "Install or open Premiere Pro. Create a challenge folder with Project, Footage, Audio and Exports inside.",
+        "From lesson 2, download and extract the main course ZIP, or film three shots on your phone. Keep the bread project for day 19.",
+        "Create a project, import three clips and preview each. Save, close and reopen to check the media stays linked."
+      ],
+      "idea": "Morning ritual — a cup, a pour and the first sip in three shots.",
+      "deliverable": "A saved project with three playable clips.",
+      "footageId": 0,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Pair the pour with your own empty-cup and sipping shots. Rename the imported items in story order and set a recognizable poster frame for each.",
+        "deliverable": "Day01.prproj · Three linked clips",
+        "edit": "The Project panel shows 01 Empty, 02 Pour and 03 Sip. The middle thumbnail shows liquid entering the cup.",
+        "check": "After closing and reopening, scrub each source from start to finish. All three play with no offline warning. No export is needed.",
+        "image": {
+          "src": "targets/day-01.png",
+          "alt": "Three labeled project thumbnails showing an empty mug, coffee pouring and a sip.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 2,
+      "phase": "Foundations",
+      "title": "Make your first cut",
+      "sections": [
+        2
+      ],
+      "watch": "Follow the crash course through a first timeline and export.",
+      "practice": [
+        "Create a sequence from your first clip. Add the other two in story order.",
+        "Trim the starts and ends until only the action remains. Play the result without stopping.",
+        "Export an H.264 draft and play it outside Premiere. Note one cut that feels late."
+      ],
+      "idea": "From empty to full — a 12-second coffee story.",
+      "deliverable": "One playable MP4 and a trim note.",
+      "footageId": 1,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Replace the last shot with First sip. Cut from the stream to the cup approaching the mouth. Keep the cup in roughly the same part of the frame.",
+        "deliverable": "Day02.mp4 · 12 seconds · H.264",
+        "edit": "Use three consecutive shots, not a split screen. Show the empty cup for 3 seconds, the pour for 5 and the sip for 4. Cut at 00:03 and 00:08.",
+        "check": "Play the file outside Premiere. The sip finishes before the last frame, with no black gap between shots. Save one note naming a cut time and how far you would move it.",
+        "image": {
+          "src": "targets/day-02.png",
+          "alt": "Three storyboard panels showing the empty mug, pour and first sip.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 3,
+      "phase": "Foundations",
+      "title": "Test a smart tool",
+      "sections": [
+        3,
+        26
+      ],
+      "watch": "Survey AI features and check terminology for unfamiliar formats.",
+      "practice": [
+        "Duplicate yesterday’s sequence and write down one slow task, such as finding a particular shot.",
+        "Try an available AI feature on a practice clip you own, or use manual markers if the feature is unavailable.",
+        "Compare the result with a manual pass. Record one missed detail and correct it."
+      ],
+      "idea": "A search for the perfect pour told through three alternate takes.",
+      "deliverable": "Two versions and one sentence on which worked better.",
+      "footageId": 2,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Mark the first frame where the milk pattern is recognizable. Compare a tool-assisted selection with your manual marker, or use two different manual searches if the tool is unavailable.",
+        "deliverable": "Latte_A and Latte_B · Two 6-second sequences plus a note",
+        "edit": "Both start with moving milk and end with one second on the pattern. Change only the middle two seconds so A shows the early swirl and B shows the design taking shape.",
+        "check": "Record the two source timecodes and name the method that found the clearer reveal. The comparison should still make sense with audio muted.",
+        "image": {
+          "src": "targets/day-03.png",
+          "alt": "Two rows of latte-art frames with matching endpoints and different stages of the swirl.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 4,
+      "phase": "Foundations",
+      "title": "Organize a film project",
+      "sections": [
+        4,
+        5
+      ],
+      "watch": "Focus on workspace layout, project structure and bins.",
+      "practice": [
+        "Pick a repeatable process for your final one-minute film. Write its beginning, change and payoff.",
+        "Film a wide shot, two actions, two details and an ending. Back them up before importing.",
+        "Make bins for selects, sound and sequences. Arrange the monitors and timeline, then save your workspace."
+      ],
+      "idea": "The maker — follow one person turning raw material into something useful.",
+      "deliverable": "A six-shot library and a three-beat film brief.",
+      "footageId": 3,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Put Pottery wheel in a References bin and use it to plan six original shots. For pottery, cover the room, raw clay, centering, fingertips, wheel movement and finished vessel. Substitute equivalent stages for your own subject.",
+        "deliverable": "Maker.prproj · Six original selects and a three-line brief",
+        "edit": "The Selects bin contains one wide view, two actions, two details and one result. Label them 01–06. Keep the downloaded reference separate from those six shots.",
+        "check": "Write one line each for the starting material, the change and the finished object. Each line names a shot number that proves it on screen.",
+        "image": {
+          "src": "targets/day-04.png",
+          "alt": "Six pottery-process thumbnails ranging from the studio wide view to the finished vessel.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 5,
+      "phase": "Foundations",
+      "title": "Build a selects sequence",
+      "sections": [
+        5,
+        26
+      ],
+      "watch": "Review importing, sequences, frame rates and codecs.",
+      "practice": [
+        "Inspect the frame size and frame rate of your main footage. Create a matching sequence.",
+        "Set In and Out points for each useful action in the Source Monitor.",
+        "Append the ranges and add markers for gaps in the story. Save a copy for tomorrow."
+      ],
+      "idea": "A silent tour of a maker’s workbench, wide to tight.",
+      "deliverable": "A labeled selects sequence with at least six ranges.",
+      "footageId": 4,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Mark the wood just before tool contact, the working motion and the last useful frame. Use the cutting action as a reference insert among five workshop shots of your own.",
+        "deliverable": "Carpenter_Selects · Six marked ranges, 12 seconds total",
+        "edit": "Lay out six two-second ranges in order. Show workspace, measurement, marked line, cutting action, sawdust and result. Use your own coverage for missing stages.",
+        "check": "Each marker names what to look at. The tool reaches the board in range four, and the last range shows the changed edge. Save a duplicate before trimming further.",
+        "image": {
+          "src": "targets/day-05.png",
+          "alt": "Six workshop selects with colored markers above the cutting timeline.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 6,
+      "phase": "Editing essentials",
+      "title": "Cut on movement",
+      "sections": [
+        6
+      ],
+      "watch": "Study cuts, ripple trims and timeline navigation.",
+      "practice": [
+        "Find two angles of the same gesture. Mark the instant the hand touches an object.",
+        "Cut from wide to close during the gesture. Ripple trim until the movement continues naturally.",
+        "Watch at normal speed, then step frame by frame to remove any repeated motion."
+      ],
+      "idea": "Getting ready — compress a long preparation into 20 seconds.",
+      "deliverable": "A continuity edit with three cuts on action.",
+      "footageId": 5,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Use the shoe in the source as a fixed point. Alternate the full frame with a tighter crop at three moments in the lace pull. Film an extra angle if the source is too soft to crop.",
+        "deliverable": "Laces · 6 seconds · Four shots, three straight cuts",
+        "edit": "Show hands reaching, fingers gripping, the lace tightening and the hands settling. Cut during movement each time. Keep the same shoe and pull direction through the edit.",
+        "check": "Step through both sides of each cut. The lace must not loosen, jump backward or repeat a tug. Play once at speed to confirm the gesture reads as one action.",
+        "image": {
+          "src": "targets/day-06.png",
+          "alt": "Three example frames from a wide and tight shoelace edit.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 7,
+      "phase": "Editing essentials",
+      "title": "Shape the pace",
+      "sections": [
+        6
+      ],
+      "watch": "Revisit trimming for rhythm and dramatic pauses.",
+      "practice": [
+        "Duplicate your sequence and keep the same opening and closing frames.",
+        "Build a hurried version by skipping pauses. In the second version, linger before the reveal.",
+        "Watch both muted. Mark where your attention shifts and refine one cut."
+      ],
+      "idea": "A last-minute departure versus a deliberate getaway.",
+      "deliverable": "Two contrasting cuts of the same event.",
+      "footageId": 6,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Choose one packing gesture as the departure point and one as the ending. Mark both frames, duplicate the sequence and vary only what happens between them.",
+        "deliverable": "Pack_Fast · 6 seconds and Pack_Slow · 12 seconds",
+        "edit": "Fast contains six one-second shots with pauses removed. Slow contains three four-second shots, including a visible hesitation before the last item goes in. Shoot a pickup if needed.",
+        "check": "Compare the first and final source frames side by side. Both versions share those frames. A muted viewing should reveal which traveler is rushing.",
+        "image": {
+          "src": "targets/day-07.png",
+          "alt": "Six short packing shots compared with three longer suitcase shots.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 8,
+      "phase": "Editing essentials",
+      "title": "Compose the frame",
+      "sections": [
+        7
+      ],
+      "watch": "Select scale, position, crop and opacity topics.",
+      "practice": [
+        "Place a wide clip above a second shot. Lower opacity to compare subject positions.",
+        "Adjust scale and position until the focal points line up. Restore opacity.",
+        "Crop a distracting edge and inspect the result at full resolution for softness or gaps."
+      ],
+      "idea": "A doorway that opens onto a different street.",
+      "deliverable": "A matched pair with a before-and-after still.",
+      "footageId": 7,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Pause on an open doorway and overlay your own street view at half opacity. Align the door opening with a vertical street edge, then restore full opacity before cutting.",
+        "deliverable": "Doorway · 6-second sequence plus Before.png and After.png",
+        "edit": "Hold the door shot for 3 seconds and the street for 3. Place the chosen vertical edge on the same guide across the straight cut, within 5% of the frame width.",
+        "check": "Save the same incoming frame before and after repositioning. Inspect all four corners at full size for exposed canvas. No ghost image should remain.",
+        "image": {
+          "src": "targets/day-08.png",
+          "alt": "A doorway and a street view aligned around the same visual center.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 9,
+      "phase": "Editing essentials",
+      "title": "Bridge two scenes",
+      "sections": [
+        8
+      ],
+      "watch": "Review audio and video transitions.",
+      "practice": [
+        "Choose two different locations. Cut directly between them as a baseline.",
+        "Bring the second location’s sound in early. Listen with your eyes closed.",
+        "Try a dissolve with extra frames on both sides. Keep it only if it helps signal time passing."
+      ],
+      "idea": "From a quiet room to rush hour in 15 seconds.",
+      "deliverable": "A sound bridge and one justified picture transition.",
+      "footageId": 8,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Record a quiet interior and a traffic bed. Place the highway shot after the interior, then slide the traffic sound earlier without moving the picture cut.",
+        "deliverable": "RushHour · 15 seconds · One J-cut",
+        "edit": "Show the room until 00:06 and the highway for the remaining 9 seconds. Start traffic at 00:05, softly under room tone, and finish the sound change by 00:07.",
+        "check": "With eyes closed, hear the location change before the picture switches. Keep the straight cut and add a marker explaining why the abrupt visual change suits the reveal.",
+        "image": {
+          "src": "targets/day-09.png",
+          "alt": "An interior and a highway paired with an audio timeline for the J-cut exercise.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 10,
+      "phase": "Editing essentials",
+      "title": "Record a clear voice",
+      "sections": [
+        9
+      ],
+      "watch": "Focus on dialogue controls and Essential Sound.",
+      "practice": [
+        "Record a two-sentence interview about your process and ten seconds of room tone.",
+        "Tag speech as dialogue and balance clip gain. Compare a light cleanup pass with the original.",
+        "Fill a pause with room tone. Listen on speakers and headphones for abrupt changes."
+      ],
+      "idea": "The one tool I always keep — an audio portrait with detail shots.",
+      "deliverable": "A clear 20-second interview sequence.",
+      "footageId": 9,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Record two sentences about a favorite tool. Cover the join with workshop hands and lay your own room tone beneath the pause. Use your own voice throughout.",
+        "deliverable": "ToolPortrait · 20 seconds · Dialogue and room tone",
+        "edit": "Open on your speaker for 7 seconds, show the workshop from 00:07 to 00:12 and return to the speaker for 8 seconds. Keep the voice continuous under the cutaway.",
+        "check": "Listen without picture. Both sentences are complete, the pause has an audible noise floor, and no syllable clips or vanishes at the join.",
+        "image": {
+          "src": "targets/day-10.png",
+          "alt": "A tool at a wooden bench above a timeline with audio waveforms.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 11,
+      "phase": "Story & color",
+      "title": "Mix a soundscape",
+      "sections": [
+        9
+      ],
+      "watch": "Select music, ambience and sound effects topics.",
+      "practice": [
+        "Put speech, ambience and effects on separate tracks. Record a tap or scrape to match the image.",
+        "Sync the effect to contact. Add your own music or a rhythm made from recorded sounds.",
+        "Lower the rhythm under speech with keyframes. Check meters for clipping and test at low volume."
+      ],
+      "idea": "A beat built from the sounds of making breakfast.",
+      "deliverable": "A three-layer mix with every word intelligible.",
+      "footageId": 10,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Pick three visible knife contacts. Record three taps, an ambience bed and one spoken recipe line. Build your rhythm from the taps and lower it during the line.",
+        "deliverable": "ChopMix · 12 seconds · Three named audio tracks",
+        "edit": "A1 holds speech, A2 carries continuous ambience and A3 contains the chopping rhythm. Three clear taps land within one frame of visible knife contacts.",
+        "check": "The rhythm drops under the voice and returns afterward. At low playback volume every word is clear, and the master meter never clips.",
+        "image": {
+          "src": "targets/day-11.png",
+          "alt": "Vegetable chopping above three audio tracks with visible impact peaks.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 12,
+      "phase": "Story & color",
+      "title": "Design titles and credits",
+      "sections": [
+        10
+      ],
+      "watch": "Study text, motion graphics and credit placement.",
+      "practice": [
+        "Write a short title and one line identifying the speaker. Choose one typeface and two sizes.",
+        "Position text away from faces. Test contrast on the brightest and darkest frames.",
+        "Animate a short entrance and add end credits. Read each card aloud during playback."
+      ],
+      "idea": "An opening title for a neighborhood portrait.",
+      "deliverable": "A title, lower third and readable credit card.",
+      "footageId": 11,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Choose the side of the portrait with empty space. Use a location or descriptive label instead of making up the subject’s name. Make the second line smaller than the first.",
+        "deliverable": "StreetPortrait · 9 seconds · Three graphic elements",
+        "edit": "Open with a 2-second title. Show the portrait for 5 seconds with “Street portrait” above “At the crossing” for at least 3 seconds. End on a 2-second credit naming your edit.",
+        "check": "Fade the lower third in over six frames. At phone size both lines clear the face and remain legible over the brightest background.",
+        "image": {
+          "src": "targets/day-12.png",
+          "alt": "A two-line lower third in the negative space beside an urban portrait.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 13,
+      "phase": "Story & color",
+      "title": "Edit the spoken story",
+      "sections": [
+        11
+      ],
+      "watch": "Choose transcripts, text-based edits and captions.",
+      "practice": [
+        "Transcribe your interview or type the lines manually. Remove one redundant phrase.",
+        "Cover the edit with a detail shot and listen for a natural breath.",
+        "Correct names, break captions at phrases and verify sync with sound muted."
+      ],
+      "idea": "One surprising fact about a familiar craft, told in a single quote.",
+      "deliverable": "A captioned quote and a checked subtitle file.",
+      "footageId": 12,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Use Interview framing for a private caption-position test. Place an example cue below the face. For the actual quote, use your own interview picture and speech so the stock subject is never assigned your words.",
+        "deliverable": "Quote.mp4 and Quote.srt · 12 seconds",
+        "edit": "Cut one redundant phrase from your recording and cover that join with a detail shot. Use three or four caption cues of at most two lines each. Keep eyes and mouth visible.",
+        "check": "Load the SRT beside the exported video. Check the first and last spoken words against their cues within two frames. Watch muted for bad breaks or missing words.",
+        "image": {
+          "src": "targets/day-13.png",
+          "alt": "Example interview framing with a short caption below the speaker’s face.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 14,
+      "phase": "Story & color",
+      "title": "Correct exposure and color",
+      "sections": [
+        12
+      ],
+      "watch": "Focus on primary correction before styling.",
+      "practice": [
+        "Choose two related shots. Check source color space and the sequence output before adjusting either.",
+        "Use the waveform to compare shadows and highlights. Adjust exposure while protecting detail.",
+        "Find a neutral object, balance temperature and tint, then toggle corrections to check skin or familiar colors."
+      ],
+      "idea": "The same street in sun and shade, made to feel continuous.",
+      "deliverable": "Two corrected shots and comparison stills.",
+      "footageId": 13,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Choose a shaded stretch of street and a brighter pavement view. Use two time ranges or add a second street shot. Match a neutral surface before adjusting contrast.",
+        "deliverable": "StreetMatch · Two 4-second shots and two comparison stills",
+        "edit": "An 8-second straight cut moves from shade to sun. Leaf texture stays visible in the shadows and bright paving retains detail. A neutral surface should not jump from blue to yellow.",
+        "check": "Save one before-and-after comparison per shot at identical frame positions. Inspect the waveform for flattened highlights and loop the join three times for a brightness flash.",
+        "image": {
+          "src": "targets/day-14.png",
+          "alt": "Two versions of a tree-lined street showing a shadow correction and waveform.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 15,
+      "phase": "Story & color",
+      "title": "Match shots and build a look",
+      "sections": [
+        12,
+        24
+      ],
+      "watch": "Review grading and preview advanced color choices.",
+      "practice": [
+        "Choose a reference frame. For ARRI practice, identify the exact Log C variant and confirm one appropriate conversion to Rec.709, avoiding a second transform.",
+        "Match adjacent shots for brightness, neutral balance and saturation. Check the cut on a loop.",
+        "Duplicate the balanced sequence and create warm and cool variations. Compare both against the reference."
+      ],
+      "idea": "One landscape at two emotional temperatures, as a private grade test.",
+      "deliverable": "A neutral match and two labeled grade stills.",
+      "footageId": 14,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Balance two mountain views, then duplicate the neutral sequence. Keep the ridge line and framing unchanged while pushing one version toward amber and the other toward blue. Use ARRI separately for the optional log test.",
+        "deliverable": "Ridge_Neutral · 8 seconds plus Warm.png and Cool.png",
+        "edit": "Cut between two four-second ranges without a sudden exposure change. Capture both grade stills at 00:02 from the same source frame so the color difference is easy to judge.",
+        "check": "Compare neutral, warm and cool side by side. Ridge layers remain distinct in all three, the bright sky retains gradation, and neither look changes the crop.",
+        "image": {
+          "src": "targets/day-15.png",
+          "alt": "Three mountain views illustrating neutral, warm and cool color palettes.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 16,
+      "phase": "Creative techniques",
+      "title": "Export a documentary draft",
+      "sections": [
+        13
+      ],
+      "watch": "Watch export settings and the Media Encoder workflow.",
+      "practice": [
+        "Assemble your own interview and process shots into a one-minute beginning, change and payoff.",
+        "Set the full range and export H.264 at your sequence size and rate. Queue a smaller review copy if Media Encoder is available.",
+        "Play the file end to end outside Premiere. Log three fixes with timecodes."
+      ],
+      "idea": "A minute with a maker — the first complete telling of your film.",
+      "deliverable": "A 60-second rough cut and a revision list.",
+      "footageId": 15,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Use the kneading shot in a duplicate timeline to test covering a sentence with action. For a bread story, open on ingredients and end on a loaf. For another subject, replace dough with the equivalent step from your shoot.",
+        "deliverable": "Maker_Rough_v1.mp4 · 60 seconds and three timed notes",
+        "edit": "Use 0–10 seconds for the person and material, 10–45 for the work and 45–60 for the result. Cover one uninterrupted phrase with a 4-second detail of hands working.",
+        "check": "Play the full H.264 export. Write three timecoded revisions, one each for story, sound and picture. Confirm the last image shows what changed, with unrelated practice inserts removed.",
+        "image": {
+          "src": "targets/day-16.png",
+          "alt": "A bread-story storyboard progressing from kitchen setup through kneading to a finished loaf.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 17,
+      "phase": "Creative techniques",
+      "title": "Repair a difficult shot",
+      "sections": [
+        14
+      ],
+      "watch": "Select stabilization, blur, tracking and animation examples.",
+      "practice": [
+        "Duplicate a shaky shot and stabilize one copy. Compare edge crop and warping.",
+        "Draw a blur mask over a moving detail and track it through the shot.",
+        "Step through the frames and keyframe drift corrections. Remove any repair that distracts."
+      ],
+      "idea": "A handheld walk past a sign whose lettering disappears.",
+      "deliverable": "An eight-second repair test with a checked mask.",
+      "footageId": 16,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Pick an 8-second stretch of the night walk. Track a bright sign or window as it moves across the frame. Compare a stabilized copy with the original before choosing the crop.",
+        "deliverable": "NightRepair · 8-second repaired clip plus original sequence",
+        "edit": "Only the selected detail is blurred. Buildings stay upright, faces outside the mask are sharp and the crop never reveals black corners. Retain the walking motion.",
+        "check": "Check every frame for a slipping mask, especially at the edges. Export without the blue mask controls and verify that the sign never becomes readable while visible.",
+        "image": {
+          "src": "targets/day-17.png",
+          "alt": "A night street with a small tracked blur on a sign and a mask outline for editing.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 18,
+      "phase": "Creative techniques",
+      "title": "Control speed and motion",
+      "sections": [
+        15,
+        16
+      ],
+      "watch": "Study slow motion, speed ramps and travel styling.",
+      "practice": [
+        "Find a moving subject and inspect the source rate. Try 50% speed for 50 fps footage in a 25 fps sequence.",
+        "Add speed keyframes around peak action and soften the ramp.",
+        "Compare a clean cut with a stylized zoom or overlay. Inspect playback for stutter."
+      ],
+      "idea": "A passing bicycle slows as it crosses the center line.",
+      "deliverable": "A short travel edit with one motivated speed change.",
+      "footageId": 17,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Mark the cyclists’ most prominent position. Ease down into the approach, hold the slower motion as the wheels pass the marker, then ease back up. If the source rate is low, use a gentler change.",
+        "deliverable": "Ride.mp4 · 6-second travel shot with one speed ramp",
+        "edit": "Start and finish at normal speed. Center the slowest 2 seconds around the riders, with smooth changes on both sides. Keep a clean version to compare with the optional zoom.",
+        "check": "Step through the wheels and spokes to check for frozen frames or bent rims. The riders should keep moving in one direction without a visible jump in speed.",
+        "image": {
+          "src": "targets/day-18.png",
+          "alt": "Two cyclists above a speed curve that slows in the middle and returns to normal.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 19,
+      "phase": "Creative techniques",
+      "title": "Key a new background",
+      "sections": [
+        17,
+        19
+      ],
+      "watch": "Select Ultra Key and locate the advanced project resources.",
+      "practice": [
+        "Retrieve the Sections 19–23 archive from section 1 lesson 2 if following along. Keep its files together.",
+        "Film an object against evenly lit green paper. Put it above a city plate and sample green with Ultra Key.",
+        "Inspect the matte for holes, refine the edges and check for green spill against light and dark plates."
+      ],
+      "idea": "A miniature toy towers over a city skyline.",
+      "deliverable": "A five-second composite and an organized advanced project folder.",
+      "footageId": 18,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Film a toy against green paper and place the skyline on V1. Put the toy on V2, key the paper away and frame the base behind a roof edge using a simple foreground mask.",
+        "deliverable": "Skyline_Key.mp4 · 5 seconds plus the organized advanced project folder",
+        "edit": "The toy appears taller than at least one building. It stays anchored to the roofline throughout, with sky showing cleanly through open gaps around the toy.",
+        "check": "Check frame one, the midpoint and the final frame at 100%. No green outline, transparent patches inside the toy or floating base should show. Keep the bread-project files separate.",
+        "image": {
+          "src": "targets/day-19.png",
+          "alt": "A giant red toy composited against a skyline with clean edges and matching light.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 20,
+      "phase": "Creative techniques",
+      "title": "Reframe for vertical video",
+      "sections": [
+        18
+      ],
+      "watch": "Review vertical sequences and Auto Reframe.",
+      "practice": [
+        "Duplicate the travel edit into a 9:16 sequence. Try Auto Reframe or position each clip by hand.",
+        "Follow the moving subject with position keyframes. Adjust text to clear the top and bottom edges.",
+        "Export and check on a phone for cropped faces, small text or sudden jumps."
+      ],
+      "idea": "A vertical postcard from a busy crossing.",
+      "deliverable": "A 1080 × 1920 preview with readable titles.",
+      "footageId": 19,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Select one person crossing the street. Reframe around their path, adding manual position keys where the automatic crop loses them. Use a portrait sequence with no embedded sidebars.",
+        "deliverable": "Crossing.mp4 · 1080 × 1920 · 8 seconds",
+        "edit": "Show “Crossing” for the first 2 seconds, inset at least 10% from the top and sides. Keep the pedestrian’s head in the central third horizontally while they cross.",
+        "check": "Watch upright on a phone. No abrupt pan, clipped head, text overlap or black side strips should appear. Use a shorter walking range and a second angle if coverage runs out.",
+        "image": {
+          "src": "targets/day-20.png",
+          "alt": "A vertical street-crossing frame with a centered pedestrian and inset title.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 21,
+      "phase": "Advanced editing",
+      "title": "Work with proxies and angles",
+      "sections": [
+        20,
+        26
+      ],
+      "watch": "Choose proxies, multicam, nesting and related terms.",
+      "practice": [
+        "Create a proxy for one large clip, attach it and toggle playback to confirm alignment.",
+        "Record the same action on two devices with a clap, or pair a wide shot with a cropped copy. Sync at the clap or matching frame.",
+        "Switch angles in a multicam edit. Nest one group of inserts and verify full-resolution media is online."
+      ],
+      "idea": "A two-angle demonstration of folding a paper plane.",
+      "deliverable": "A synced 20-second edit and a tested proxy toggle.",
+      "footageId": 20,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Use one clear paper crease as a sync point for the original and cropped views. Attach a proxy and mark the frame where a fingertip flattens the fold. Use your own wider demonstration to extend short coverage.",
+        "deliverable": "Paper_Multicam · 20 seconds with a nested insert and attached proxy",
+        "edit": "Show a wide setup for 5 seconds, a close fold for 7 and a wide finish for 8. The nested detail belongs inside the middle section. Switch angles twice without repeating a fold.",
+        "check": "At the crease marker, toggle proxies off and on. The fingertip stays on the same fold at the same timecode. Confirm full-resolution media is online before export.",
+        "image": {
+          "src": "targets/day-21.png",
+          "alt": "Two synchronized views of a paper fold above a multicam timeline.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 22,
+      "phase": "Advanced editing",
+      "title": "Give text a purpose",
+      "sections": [
+        21
+      ],
+      "watch": "Choose text reveals, film treatments or VHS styling.",
+      "practice": [
+        "Pick a shot with a strong moving edge. Place a title above it.",
+        "Animate a mask so the edge reveals the title. Check the first and last frames.",
+        "Compare clean type with a retro treatment. Choose the more legible version at phone size."
+      ],
+      "idea": "The name of a street appears from behind a passing bus.",
+      "deliverable": "A six-second title reveal and a clean alternate.",
+      "footageId": 21,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Use the trailing edge of the bus as a moving mask boundary. Place “Main Street” on the background and reveal it as the bus clears the lettering. Reverse the wipe direction if the bus travels left.",
+        "deliverable": "Bus_Clean.mp4 and Bus_Retro.mp4 · 6 seconds each",
+        "edit": "Start with the title hidden. Reveal the letters behind the moving edge and leave the whole title readable for the last 2 seconds. Keep timing and type identical in both versions.",
+        "check": "Step through the reveal. No letters should spill onto the bus. The retro treatment can change texture and color but must leave all letters readable at phone size.",
+        "image": {
+          "src": "targets/day-22.png",
+          "alt": "White street lettering emerging behind the trailing edge of a passing bus.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 23,
+      "phase": "Advanced editing",
+      "title": "Build a split screen",
+      "sections": [
+        22
+      ],
+      "watch": "Review masks, zooms, blend modes and split screens.",
+      "practice": [
+        "Stack two clips and crop them into halves. Align a horizon or tabletop across the seam.",
+        "Match the timing of two movements and keyframe a small zoom.",
+        "Test a texture with a blend mode. Bypass it and compare the clarity of the seam."
+      ],
+      "idea": "Two different mornings converge on the same cup.",
+      "deliverable": "A split-screen loop with synchronized motion.",
+      "footageId": 22,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Pair the breakfast table with your own mug shot. Crop the clips into equal halves, align the table edges and match a gesture or a small push-in on both sides. Use keyframed motion if the plate is still.",
+        "deliverable": "Breakfast_Loop.mp4 · 4 seconds · 50/50 split",
+        "edit": "The seam sits at frame center. Both sides reach their closest point at 00:02 and return to the opening composition at the end. Keep the tabletop aligned within five pixels at 1080p.",
+        "check": "Play three loops in a row. The seam never opens into a gap and neither side visibly jumps at the restart. Compare with the texture layer bypassed.",
+        "image": {
+          "src": "targets/day-23.png",
+          "alt": "A plate and mug on opposite sides of an aligned tabletop with a centered seam.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 24,
+      "phase": "Advanced editing",
+      "title": "Cut a short promo",
+      "sections": [
+        23,
+        25
+      ],
+      "watch": "Review stock, templates and music, then the split-screen ad project.",
+      "practice": [
+        "Write an original tagline. Select two shots with matching shapes and record their sources and terms.",
+        "Make a 15-second split-screen spot with your own sound. Replace any template text with your own wording.",
+        "Finish with an original end card. Check credits and remove any material without clear permission."
+      ],
+      "idea": "A brand-free promo for cycling to work, pairing pedals and footsteps.",
+      "deliverable": "A 15-second promo and an asset log.",
+      "footageId": 23,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Pair the circular bicycle wheel with your own low-angle footstep. Mark a spoke or tire detail and sync it with heel contact. Build an original cycling message without borrowed branding.",
+        "deliverable": "MoveYourWay.mp4 · 15 seconds plus a source log",
+        "edit": "Use 3 seconds of wheel detail, 9 seconds of split-screen movement and a 3-second end card reading “Move your way”. Land two footfalls on matching wheel beats.",
+        "check": "Watch muted to check timing and read the full end card. Log creator, source, license and use for every picture and sound. Remove any unauthorized logo or implied endorsement.",
+        "image": {
+          "src": "targets/day-24.png",
+          "alt": "A bicycle wheel and sneaker paired across a split screen with an original tagline.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 25,
+      "phase": "Advanced editing",
+      "title": "Refine a cinematic grade",
+      "sections": [
+        24
+      ],
+      "watch": "Concentrate on advanced grading and consistency.",
+      "practice": [
+        "Use a private camera sample test to compare a neutral conversion with a subtle contrast curve. Keep samples outside the film.",
+        "On your own rough cut, balance each shot before applying a shared look. Check comparable frames on scopes.",
+        "Review the darkest and brightest cuts in motion. Reduce the look wherever it hides story detail."
+      ],
+      "idea": "A workshop shifts from cool morning light to a warm finished reveal.",
+      "deliverable": "Three matched film stills and a saved look reference.",
+      "footageId": 24,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Take three woodworking frames with different amounts of light on the timber. Balance them separately, then apply one restrained look. Repeat on three comparable shots from your own film. Keep ARRI tests separate.",
+        "deliverable": "Three film stills and Wood_Look.png · Four labeled files",
+        "edit": "Save a wide, action and detail still from your film. Save the wood reference with warm highlights and slightly cooler shadows. The grain should remain visible in both bright and dark areas.",
+        "check": "Compare a recurring surface across the film stills. It should keep a consistent hue without an orange cast on hands. Record the source timecode in each filename.",
+        "image": {
+          "src": "targets/day-25.png",
+          "alt": "Three matched workshop views with warm wood highlights and cooler shadows.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 26,
+      "phase": "Finish the film",
+      "title": "Rebuild the story",
+      "sections": [
+        6,
+        11
+      ],
+      "watch": "Revisit trims and speech editing for the final film.",
+      "practice": [
+        "Read the three timed notes from day 16. State the central question in one line.",
+        "Reorder the strongest quote and images around that question. Record missing inserts yourself.",
+        "Screen the cut for someone or return after a break. Write down where the story becomes unclear."
+      ],
+      "idea": "What takes the longest? A process film built around one unexpected delay.",
+      "deliverable": "A revised one-minute cut and a short feedback log.",
+      "footageId": 25,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Try a 2-second clock cutaway during a pause in a duplicate cut. Compare it with holding on the maker. If the clock suggests a false delay, use a real waiting moment from your shoot instead.",
+        "deliverable": "Maker_v2.mp4 · 60 seconds plus a feedback log",
+        "edit": "State the question in the first 10 seconds, show the obstacle by 00:30 and answer it in the final 10 seconds. Keep the original speech continuous under the waiting insert.",
+        "check": "Record the insert time, the viewer’s interpretation and your keep-or-remove decision. Replace equal screen time elsewhere so the revision stays at one minute.",
+        "image": {
+          "src": "targets/day-26.png",
+          "alt": "A three-shot comparison of the maker, a clock insert and a return to the work.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 27,
+      "phase": "Finish the film",
+      "title": "Lock the picture",
+      "sections": [
+        7,
+        8,
+        14
+      ],
+      "watch": "Review only framing, transitions or repair techniques needed for the cut.",
+      "practice": [
+        "Address the biggest story problem first. Remove redundant shots and check screen direction.",
+        "Watch muted for gaps, repeated frames, stray effects and rushed credits.",
+        "Set the final duration, duplicate the timeline and label it Picture Lock. Preserve this copy."
+      ],
+      "idea": "A wordless version of the process that still communicates the payoff.",
+      "deliverable": "A locked 60-second sequence including credits.",
+      "footageId": 26,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Find three possible endpoints in the pottery wrapping clip, before, during and after a fold. Choose the frame where the action feels complete. Apply the same test to your own ending.",
+        "deliverable": "Picture_Lock_v1 · 60-second protected sequence including credits",
+        "edit": "Finish the last gesture by 00:55. Hold the result for 2 seconds, then show a 3-second credit card through 01:00. Move longer credits earlier if necessary.",
+        "check": "Watch muted and step over the final two edits. No stray frame, missing ending or accidental black tail should appear. Keep the lock untouched and duplicate it for finishing.",
+        "image": {
+          "src": "targets/day-27.png",
+          "alt": "Hands wrapping pottery above a locked edit ending with a black credit card.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 28,
+      "phase": "Finish the film",
+      "title": "Finish sound and captions",
+      "sections": [
+        9,
+        10,
+        11
+      ],
+      "watch": "Revisit the audio mix, credits and subtitle workflow.",
+      "practice": [
+        "On a finishing copy, smooth ambience across cuts and lower competing sounds under speech.",
+        "Check credits against your asset log. Retime every caption against locked dialogue.",
+        "Watch once muted and listen once without the picture. Fix unreadable lines and distracting peaks."
+      ],
+      "idea": "An accessible screening cut of your maker portrait.",
+      "deliverable": "A mixed timeline, final credits and synced SRT.",
+      "footageId": 27,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Record or source a cleared sewing sound and sync it to visible needle movement. Add a cue such as “[Sewing machine whirs]” only while it is audible. Apply that timing test to a real sound in your locked film.",
+        "deliverable": "Maker_Mix · 60 seconds with final credits and Maker.srt",
+        "edit": "The machine test has a cue below the needle and a dip in level beneath speech. In the film, caption meaningful sounds and dialogue, with at most two lines per cue and no overlap with credits.",
+        "check": "Reload the SRT. Verify first and last cues, check the quietest sentence on speakers and compare the final picture frame with day 27. No picture edit may have shifted.",
+        "image": {
+          "src": "targets/day-28.png",
+          "alt": "A sewing-machine close-up with a sound caption, caption blocks and audio tracks.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 29,
+      "phase": "Finish the film",
+      "title": "Master and inspect",
+      "sections": [
+        12,
+        24,
+        13
+      ],
+      "watch": "Review final color matching and delivery settings.",
+      "practice": [
+        "Compare locked shots with day 25 references. Bypass grades to catch accidental double corrections.",
+        "Confirm full-resolution media, output range, frame rate and caption choice. Export a master and an H.264 viewing copy.",
+        "Watch both outside Premiere from first to last frame. Log and fix any color shift, dropout or missing credit."
+      ],
+      "idea": "A premiere-ready version of your one-minute documentary.",
+      "deliverable": "A checked master, viewing copy and quality-control log.",
+      "footageId": 28,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Use a 5-second glassworking extract as a separate stress test. Export it with both delivery presets. Compare the bright flame edge and surrounding dark detail at the same frame, then export the film.",
+        "deliverable": "Maker_Master.mov and Maker_Review.mp4 · 60 seconds each plus a QC log",
+        "edit": "Use a high-quality master such as ProRes 422 and an H.264 viewing copy at the locked sequence size and rate. Both start and end on the same film frames. Keep the flame test outside the movie.",
+        "check": "Log resolution, rate, duration, caption choice and playback results for both files. Compare flame detail in the tests and check the movie for lifted blacks, missing audio or a clipped credit.",
+        "image": {
+          "src": "targets/day-29.png",
+          "alt": "Matching master and review frames of a bright glassworking flame against deep shadows.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    },
+    {
+      "day": 30,
+      "phase": "Finish the film",
+      "title": "Screen your finished film",
+      "sections": [
+        28,
+        13
+      ],
+      "watch": "Watch the conclusion and revisit export only for remaining fixes.",
+      "practice": [
+        "Screen your film locally with captions. Ask what changed for the subject by the final frame.",
+        "Make any essential fixes and replay the final export. Confirm all permissions before any public sharing.",
+        "Archive the project, media, licenses, captions and exports. Reopen from the archive and write three lessons for the next film."
+      ],
+      "idea": "One minute, one transformation — your finished original short.",
+      "deliverable": "A finished 60-second film, verified archive and reflection.",
+      "footageId": 29,
+      "outputBrief": {
+        "label": "Proposed practice · Not an instructor requirement",
+        "practice": "Study the artist looking at the painting. Hold a reaction for 2 seconds and ask whether it explains the result better than an object close-up. Use your own maker’s reaction or finished object in the final cut.",
+        "deliverable": "One-minute film package · Master, viewing copy, SRT, archive and three reflections",
+        "edit": "A viewer sees the starting material, a decisive change and the outcome. Give the final image room to settle before readable credits. Keep all 60 seconds, including credits, and remove unrelated practice material.",
+        "check": "Play the viewing copy with captions. Reopen the archived project with linked media, project files, exports and source log. Write what the viewer understood, one successful cut and one change for the next film.",
+        "image": {
+          "src": "targets/day-30.png",
+          "alt": "An artist stepping back to consider the completed painting in a softly lit studio.",
+          "label": "Illustrative generated target · Not actual footage or a solution video."
+        }
+      }
+    }
+  ]
+}
