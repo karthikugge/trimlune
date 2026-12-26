@@ -46,3 +46,20 @@ body[data-page=writing] #sky{filter:hue-rotate(-16deg)}
  @keyframes pageIn{from{opacity:0;transform:translateY(9px)}}
 }
 .writers .eyebrow{color:#292039}
+.storyFrame{margin:18px 0 0}
+.writers .sceneOpen{position:relative;display:block;overflow:hidden;width:100%;padding:0;cursor:zoom-in;border-radius:15px}
+.sceneOpen img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.sceneOpen span{position:absolute;right:10px;bottom:10px;color:white;font-size:13px;background:#101017d9;border:1px solid #ffffff33;border-radius:50px;padding:7px 12px}
+.storyFrame figcaption,.sceneViewer small{font-size:13px;color:#c8c7d1;line-height:1.45}
+.storyFrame figcaption{margin:9px 2px}
+.sceneViewer{width:min(96vw,1680px);max-width:96vw;max-height:96dvh;margin:auto;padding:0;background:#191a1e;color:white;border:1px solid #ffffff30;border-radius:15px}
+.sceneViewer::backdrop{background:#07060be8}
+.sceneViewer img{display:block;width:100%;max-height:calc(94dvh - 152px);object-fit:contain;background:#09090b}
+.sceneViewer form,.sceneViewer div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 16px}
+.writers .sceneViewer a{flex:none;color:#d4bfff;font-size:14px;padding:12px 0}
+body:has(.sceneViewer[open]){overflow:hidden}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.paused) .sceneOpen img{transition:transform .5s var(--ease)}
+ body:not(.paused) .sceneOpen:hover img{transform:scale(1.025)}
+ body:not(.paused) .sceneViewer[open]{animation:pageIn .25s var(--ease)}
+}

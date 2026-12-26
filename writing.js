@@ -28,6 +28,18 @@ const writing=(()=>{
    <div class="camBar"><div><small>Day ${pad(n)} · ${stages[d.stage]}</small><h2 tabindex="-1">${d.title}</h2></div>
    <select aria-label="Choose a plot">${stages.map((name,i)=>'<optgroup label="'+name+'">'+plots.filter(p=>p.stage===i).map(p=>'<option value="'+p.day+'" '+(p.day===n?'selected':'')+'>'+status(p.day)+pad(p.day)+' · '+p.title+'</option>').join('')+'</optgroup>').join('')}</select></div>
    <div class="writingGrid"><div class="storyBrief"><div class="storyTags"><span>${d.genre}</span><span>${d.skill}</span></div>
+   <figure class="storyFrame">
+    <button type="button" class="sceneOpen" aria-label="Enlarge scene for ${d.title}" aria-haspopup="dialog">
+     <img src="${d.image.src}" alt="${d.image.alt}" decoding="async">
+     <span aria-hidden="true">⤢　Enlarge</span>
+    </button>
+    <figcaption>${d.image.label}</figcaption>
+   </figure>
+   <dialog class="sceneViewer" aria-labelledby="sceneTitle">
+    <form method="dialog"><strong id="sceneTitle">${pad(n)} · ${d.title}</strong><button autofocus>Close</button></form>
+    <img src="${d.image.src}" alt="${d.image.alt}">
+    <div><small>${d.image.label}</small><a href="${d.image.src}" download="Trimlune-story-${pad(n)}.jpg">Save image ↓</a></div>
+   </dialog>
    <p class="storySeed">${d.plot}</p>
    <h3>Your task</h3><p>${d.task}</p>
    <div class="camCheck"><b>Check your draft</b><p>${d.check}</p></div>
@@ -51,6 +63,14 @@ const writing=(()=>{
  function bind(){
   const day=n,field=$('#storyText'),select=$('.writingDesk select'),key='draft-'+day
   field.value=read(key)
+  const viewer=$('.sceneViewer')
+  $('.sceneOpen').onclick=()=>viewer.showModal()
+  viewer.onclick=e=>{
+   if(e.target===viewer){
+    const r=viewer.getBoundingClientRect()
+    if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)viewer.close()
+   }
+  }
   const words=typeof Intl.Segmenter==='function'?new Intl.Segmenter(undefined,{granularity:'word'}):null
   function refresh(){
    const total=words?Array.from(words.segment(field.value)).filter(s=>s.isWordLike).length:(field.value.match(/\S+/g)||[]).length

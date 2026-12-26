@@ -55,7 +55,12 @@ const storyCourse={
       "task": "Start with the knock. Give the cook a reason to welcome the stranger and a reason to keep the door shut.",
       "check": "Can we tell what the cook wants from what happens to the second lunchbox?",
       "source": 0,
-      "suggestedLength": "100–150 words"
+      "suggestedLength": "100–150 words",
+      "image": {
+        "src": "story-scenes/day-01.jpg",
+        "alt": "A visitor holds a steel lunchbox out to an older cook at a blue doorway.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 2,
@@ -67,7 +72,12 @@ const storyCourse={
       "task": "Give her ten minutes to decide. Show one attempt to be in both places.",
       "check": "Does her final choice reveal something the certificate cannot?",
       "source": 0,
-      "suggestedLength": "100–150 words"
+      "suggestedLength": "100–150 words",
+      "image": {
+        "src": "story-scenes/day-02.jpg",
+        "alt": "A schoolgirl with a ribbon looks back at her brother and their dog.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 3,
@@ -79,7 +89,12 @@ const storyCourse={
       "task": "Stay on the street. Use the sound of chalk and one gesture from the neighbor to change the boy’s plan.",
       "check": "Could someone draw the new playing field from your final sentences?",
       "source": 1,
-      "suggestedLength": "100–150 words"
+      "suggestedLength": "100–150 words",
+      "image": {
+        "src": "story-scenes/day-03.jpg",
+        "alt": "A player draws a chalk boundary near a wheelchair ramp as a boy waits with a bat.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 4,
@@ -91,7 +106,12 @@ const storyCourse={
       "task": "Tell the scene through what she does with the scissors, thread and invoice. Leave her feelings unnamed.",
       "check": "Does the reader see both the price of refusing and the price of agreeing?",
       "source": 0,
-      "suggestedLength": "100–150 words"
+      "suggestedLength": "100–150 words",
+      "image": {
+        "src": "story-scenes/day-04.jpg",
+        "alt": "A tailor holds scissors over embroidered initials while a customer waits.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 5,
@@ -103,7 +123,12 @@ const storyCourse={
       "task": "Give the rider a rule he lives by. Let the customer offer a painfully good reason to break it.",
       "check": "Does he make a choice himself, and does someone pay for it?",
       "source": 0,
-      "suggestedLength": "100–150 words"
+      "suggestedLength": "100–150 words",
+      "image": {
+        "src": "story-scenes/day-05.jpg",
+        "alt": "A delivery rider shows a birthday cake to a worried woman at her door.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 6,
@@ -115,7 +140,12 @@ const storyCourse={
       "task": "Begin during the first negotiation. Let the favor force the pair to work together before departure.",
       "check": "Has the meaning of sitting together changed by the whistle?",
       "source": 1,
-      "suggestedLength": "150–250 words"
+      "suggestedLength": "150–250 words",
+      "image": {
+        "src": "story-scenes/day-06.jpg",
+        "alt": "Two travelers offer their tickets to the same seated passenger.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 7,
@@ -127,7 +157,12 @@ const storyCourse={
       "task": "Show the first purchase, a new problem it creates and a second decision that makes the problem personal.",
       "check": "Can you link each event to the previous one with “because”?",
       "source": 1,
-      "suggestedLength": "150–250 words"
+      "suggestedLength": "150–250 words",
+      "image": {
+        "src": "story-scenes/day-07.jpg",
+        "alt": "Sunshine lights a wedding portrait while rain pours down in the next room.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 8,
@@ -139,7 +174,12 @@ const storyCourse={
       "task": "Invent three increasingly costly excuses. Make the last one involve an actor who refuses to break character.",
       "check": "Does each lie create a harder problem than the last?",
       "source": 1,
-      "suggestedLength": "150–250 words"
+      "suggestedLength": "150–250 words",
+      "image": {
+        "src": "story-scenes/day-08.jpg",
+        "alt": "An actor faces visitors at the door of a flat crowded with filming equipment.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 9,
@@ -151,7 +191,12 @@ const storyCourse={
       "task": "Write three short beats separated by station announcements. Make the music change her plan.",
       "check": "Can the reader track where she is and what she risks missing?",
       "source": 1,
-      "suggestedLength": "150–250 words"
+      "suggestedLength": "150–250 words",
+      "image": {
+        "src": "story-scenes/day-09.jpg",
+        "alt": "A woman peers through a metro door at a violin player in the next carriage.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 10,
@@ -163,7 +208,12 @@ const storyCourse={
       "task": "Begin as a routine service call. Plant one odd detail before the door opens. End with the locksmith taking action.",
       "check": "Does that early detail mean something different on rereading?",
       "source": 3,
-      "suggestedLength": "150–250 words"
+      "suggestedLength": "150–250 words",
+      "image": {
+        "src": "story-scenes/day-10.jpg",
+        "alt": "A locksmith studies a wall of keys with paper tags.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 11,
@@ -175,7 +225,12 @@ const storyCourse={
       "task": "Write twelve lines of dialogue and two physical actions. Neither person can mention travel, leaving or the ticket.",
       "check": "Can a reader sense the real disagreement before the last line?",
       "source": 2,
-      "suggestedLength": "180–300 words"
+      "suggestedLength": "180–300 words",
+      "image": {
+        "src": "story-scenes/day-11.jpg",
+        "alt": "A father watches his daughter spoon sugar into tea. A ticket peeks out of her pocket.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 12,
@@ -187,7 +242,12 @@ const storyCourse={
       "task": "Write three increasingly honest attempts to record the message. Give each friend a different way of handling silence.",
       "check": "Cover the speaker names. Can you still tell who is talking?",
       "source": 2,
-      "suggestedLength": "180–300 words"
+      "suggestedLength": "180–300 words",
+      "image": {
+        "src": "story-scenes/day-12.jpg",
+        "alt": "Two bandmates lean over a shared phone in a rehearsal room.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 13,
@@ -199,7 +259,12 @@ const storyCourse={
       "task": "Alternate her spoken toast with what she reads silently. Let one phrase appear in both versions.",
       "check": "Does the audience hear a different story from the reader?",
       "source": 2,
-      "suggestedLength": "180–300 words"
+      "suggestedLength": "180–300 words",
+      "image": {
+        "src": "story-scenes/day-13.jpg",
+        "alt": "A woman with a microphone reads a page as her boss raises a toast.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 14,
@@ -211,7 +276,12 @@ const storyCourse={
       "task": "Give each speaker one fact they must protect. Let each dodge a question in a different way.",
       "check": "By the end, can we infer at least one secret without a confession?",
       "source": 2,
-      "suggestedLength": "180–300 words"
+      "suggestedLength": "180–300 words",
+      "image": {
+        "src": "story-scenes/day-14.jpg",
+        "alt": "A guard and a cleaner inspect the back of a painting in a gallery.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 15,
@@ -223,7 +293,12 @@ const storyCourse={
       "task": "Start with the customer controlling the conversation. Use a pause, a question and a written note to change who leads.",
       "check": "Who sets the terms at the end, and which line changed the balance?",
       "source": 2,
-      "suggestedLength": "180–300 words"
+      "suggestedLength": "180–300 words",
+      "image": {
+        "src": "story-scenes/day-15.jpg",
+        "alt": "A baker and an old friend face each other across a decorated cake.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 16,
@@ -235,7 +310,12 @@ const storyCourse={
       "task": "Stay on the balcony. Give her two plausible interpretations and one way to test them without going downstairs.",
       "check": "Underline every fact she knows. Could she really see, hear or infer it?",
       "source": 3,
-      "suggestedLength": "250–400 words"
+      "suggestedLength": "250–400 words",
+      "image": {
+        "src": "story-scenes/day-16.jpg",
+        "alt": "A woman on a balcony watches someone bury a box below.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 17,
@@ -247,7 +327,12 @@ const storyCourse={
       "task": "Write the final ten seconds twice, once from each runner’s viewpoint. Keep three physical details identical.",
       "check": "Can the same gesture feel generous in one account and insulting in the other?",
       "source": 3,
-      "suggestedLength": "250–400 words"
+      "suggestedLength": "250–400 words",
+      "image": {
+        "src": "story-scenes/day-17.jpg",
+        "alt": "A runner gestures to a rival just short of the finish line.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 18,
@@ -259,7 +344,12 @@ const storyCourse={
       "task": "Tell it as the curator’s guided tour. Let two small contradictions expose what the curator wants hidden.",
       "check": "Can readers spot the lie without the narrator admitting it?",
       "source": 3,
-      "suggestedLength": "250–400 words"
+      "suggestedLength": "250–400 words",
+      "image": {
+        "src": "story-scenes/day-18.jpg",
+        "alt": "A visitor in headphones turns to a curator among tape recorders.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 19,
@@ -271,7 +361,12 @@ const storyCourse={
       "task": "Write three scenes moving backward from the exit to the screening preparations to the original recording. Repeat the same sound in each.",
       "check": "Does the earliest scene change how we understand her exit?",
       "source": 3,
-      "suggestedLength": "250–400 words"
+      "suggestedLength": "250–400 words",
+      "image": {
+        "src": "story-scenes/day-19.jpg",
+        "alt": "An older woman holds a torn ticket as a younger face fills the cinema screen.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 20,
@@ -283,7 +378,12 @@ const storyCourse={
       "task": "Compress the years into three visits to the same flower bed. Slow down for the moment he must renegotiate the deal.",
       "check": "Can we feel the passing years without a list of dates?",
       "source": 3,
-      "suggestedLength": "250–400 words"
+      "suggestedLength": "250–400 words",
+      "image": {
+        "src": "story-scenes/day-20.jpg",
+        "alt": "Three generations gather in a garden scattered with calendar pages.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 21,
@@ -295,7 +395,12 @@ const storyCourse={
       "task": "Show the signal first. Build two encounters where an innocent act makes the misunderstanding worse.",
       "check": "Does the reader fear a consequence the commuter cannot yet see?",
       "source": 1,
-      "suggestedLength": "300–500 words"
+      "suggestedLength": "300–500 words",
+      "image": {
+        "src": "story-scenes/day-21.jpg",
+        "alt": "A stranger watches a red umbrella disappear into a rain-soaked street.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 22,
@@ -307,7 +412,12 @@ const storyCourse={
       "task": "Plant three clues in the surviving footage. Use a reflection, a sound and a change in someone’s position. Resolve what happened without restoring the clip.",
       "check": "Can someone solve the mystery using only clues shown before the reveal?",
       "source": 3,
-      "suggestedLength": "300–500 words"
+      "suggestedLength": "300–500 words",
+      "image": {
+        "src": "story-scenes/day-22.jpg",
+        "alt": "A wedding editor sits at a monitor showing bridal footage as the bride waits in the doorway.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 23,
@@ -319,7 +429,12 @@ const storyCourse={
       "task": "Define one rule for using the hour. Let two requests collide and make the drummer sacrifice something he values.",
       "check": "Does the outcome follow your original rule without a convenient exception?",
       "source": 0,
-      "suggestedLength": "300–500 words"
+      "suggestedLength": "300–500 words",
+      "image": {
+        "src": "story-scenes/day-23.jpg",
+        "alt": "A drummer holds a glowing hourglass in a crowded city street.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 24,
@@ -331,7 +446,12 @@ const storyCourse={
       "task": "Return to the seat three times. Change one sensory detail at each visit. Decide what she does when the doors open.",
       "check": "Does the seat acquire a new meaning each time it appears?",
       "source": 3,
-      "suggestedLength": "300–500 words"
+      "suggestedLength": "300–500 words",
+      "image": {
+        "src": "story-scenes/day-24.jpg",
+        "alt": "A cinema owner looks at a single empty seat among a full audience.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 25,
@@ -343,7 +463,12 @@ const storyCourse={
       "task": "Make the host announce a decision in public. Follow one affected person home and show a consequence the host never sees.",
       "check": "Would a thoughtful reader understand both sides even after the decision?",
       "source": 0,
-      "suggestedLength": "300–500 words"
+      "suggestedLength": "300–500 words",
+      "image": {
+        "src": "story-scenes/day-25.jpg",
+        "alt": "A quiz host examines a card as one contestant lifts a trophy.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 26,
@@ -355,7 +480,12 @@ const storyCourse={
       "task": "Write a silent scene in one room. Give three objects a history through handling alone. Decide what the tenant leaves in the final recording.",
       "check": "Remove every thought and explanation. Can a viewer still understand her decision?",
       "source": 1,
-      "suggestedLength": "250–500 words"
+      "suggestedLength": "250–500 words",
+      "image": {
+        "src": "story-scenes/day-26.jpg",
+        "alt": "A tenant films a nearly empty room with a toy visible in the mirror.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 27,
@@ -367,7 +497,12 @@ const storyCourse={
       "task": "Keep the camera in one room. Alternate three visible actions with three sounds. Write a final beat that changes how we hear the first sound.",
       "check": "Could you record every clue with a phone and ordinary household objects?",
       "source": 1,
-      "suggestedLength": "250–500 words"
+      "suggestedLength": "250–500 words",
+      "image": {
+        "src": "story-scenes/day-27.jpg",
+        "alt": "A man holding a phone looks up as water ripples in a glass.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 28,
@@ -379,7 +514,12 @@ const storyCourse={
       "task": "Draft the scene, then write a second opening that begins after the message arrives. Keep the stronger version and give the chair a visible role in the last beat.",
       "check": "Which opening creates a question faster? Cut one explanation the action already supplies.",
       "source": 4,
-      "suggestedLength": "250–500 words"
+      "suggestedLength": "250–500 words",
+      "image": {
+        "src": "story-scenes/day-28.jpg",
+        "alt": "Two siblings pause beside a worn blue armchair in an empty flat.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 29,
@@ -391,7 +531,12 @@ const storyCourse={
       "task": "Write one setup and two different endings of about 70 words each. Change only what she does after the knock. Keep one ending.",
       "check": "Does the chosen action answer whom she trusts without naming the theme?",
       "source": 4,
-      "suggestedLength": "250–500 words"
+      "suggestedLength": "250–500 words",
+      "image": {
+        "src": "story-scenes/day-29.jpg",
+        "alt": "A woman holding an invitation turns toward the door at dinner.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     },
     {
       "day": 30,
@@ -403,7 +548,12 @@ const storyCourse={
       "task": "Write a complete short story. After a break, turn it into five visible beats for one room and one performer. Decide what stays, what goes and why.",
       "check": "Read it aloud. Cut one redundant line, then time the five actions as a one-minute film. Can we see a change between the first and last image?",
       "source": 4,
-      "suggestedLength": "250–500 words"
+      "suggestedLength": "250–500 words",
+      "image": {
+        "src": "story-scenes/day-30.jpg",
+        "alt": "A cup lifts to reveal a folded note in a kitchen packed for moving.",
+        "label": "AI-generated scene · One possible interpretation"
+      }
     }
   ]
 }
