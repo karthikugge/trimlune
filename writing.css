@@ -1,0 +1,48 @@
+body[data-page=writing] #sky{filter:hue-rotate(-16deg)}
+.writingGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:4%}
+.writers .camHero h1{letter-spacing:-.045em}
+.writers .camBar select{width:min(40%,395px)}
+.storyTags,.draftBar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.draftBar{justify-content:space-between}
+.storyTags span{background:#39304c;color:#ddcbff;padding:6px 12px;border-radius:20px;font-size:13px}
+.storyTags span+span{color:#ffd6ad;background:#3d3028}
+.writers .storySeed{font:clamp(22px,1.8vw,30px)/1.38 Georgia,serif;letter-spacing:-.012em;color:#fff4df;margin:20px 0 26px;text-wrap:pretty}
+.storyBrief h3{font-weight:600;font-size:19px;margin:0 0 8px}
+.storyBrief .camCheck{margin:20px 0}
+.writers .filmStory{display:inline-block!important;margin-bottom:18px}
+.writers .notebook{padding:20px;align-self:start;background:#22232a;border-radius:17px;min-width:0}
+.notebook label{font-size:18px;font-weight:560;padding:0}
+.notebook small{color:#c8c7d1;font-size:13px}
+#storyText{display:block;width:100%;min-height:clamp(260px,39vh,540px);resize:vertical;margin:14px 0;padding:18px;font:17px/1.7 var(--sans);border:1px solid #ffffff22;border-radius:13px;background:#121318;color:#f5f3ff;caret-color:#d4bfff}
+#storyText::placeholder{color:#a7a6b1}
+.notebook .written{flex:1;background:#c3afff;color:#171226}
+.notebook .written[aria-pressed=true]{background:#9de1c8}
+.notebook .written:hover{background:#e2d6ff}
+.notebook .exports button{background:transparent;flex:1;font-size:13px;padding-inline:8px}
+.notebook button:disabled{opacity:.55;cursor:default}
+.writingHint{margin-top:14px;color:#bcbac7;font-size:13px}
+@media(min-width:861px) and (max-width:1230px){
+ #menu,#menu nav,footer nav{gap:clamp(9px,1.3vw,16px)}
+ #menu nav a,#menu #course,footer nav a{font-size:clamp(12px,1.34vw,15px)}
+ .head{gap:10px}
+}
+@media(max-width:860px){
+ .writingGrid{grid-template-columns:100%;gap:12px}
+ .writers .camBar select{width:100%}
+ .notebook .draftBar small{font-size:12px}
+ .writers .notebook{padding:14px}
+ #menu{gap:clamp(9px,3.7vh,40px)}
+ .compactLinks a{font-size:clamp(12px,3vw,16px)}
+}
+@media(max-width:400px){
+ .compactLinks a{font-size:clamp(11px,3vw,12px)}
+ .notebook .camControls{gap:5px}
+ .notebook .camControls>*{padding-inline:8px;font-size:13px}
+ .writers .notebook{padding:12px}
+ .notebook .exports button{font-size:12px}
+}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.paused) .storySeed{animation:pageIn .42s var(--ease) backwards}
+ @keyframes pageIn{from{opacity:0;transform:translateY(9px)}}
+}
+.writers .eyebrow{color:#292039}
