@@ -31,7 +31,7 @@ p{color:#50504c;font-size:clamp(16px,1.28vw,20px);font-weight:450;text-wrap:pret
 .spark{width:24%;top:1%;right:0;transform:rotate(12deg)}
 .ink{width:34%;top:13%;left:-28%;transform:rotate(-23deg)}
 .badge{bottom:3%;left:3%;width:25%;aspect-ratio:1;font:600 clamp(22px,3.2vw,50px) Geist,monospace;letter-spacing:-.06em;padding-right:.12em;transform:rotate(-18deg);border:5px solid var(--paper)}
-#work,#about,footer{border-top:var(--rule)}
+#learning,#about,footer{border-top:var(--rule)}
 .sectionHead{padding:34px 0}
 h2{font-size:clamp(38px,4.5vw,72px);line-height:1.04;letter-spacing:-.05em;font-weight:590}
 .grid,#about{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 2.5vw}

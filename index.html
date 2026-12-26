@@ -1,12 +1,13 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Karthik Ugge — Web development & visual storytelling</title>
-<meta name="description" content="Portfolio of Karthik Ugge. Explore Trimlune, PlaceDesk and Java problem solving.">
+<title>Karthik Ugge — Learning goals & interests</title>
+<meta name="description" content="Karthik Ugge’s learning goals and practice resources for filmmaking, technical interviews and Java algorithms.">
 <script>
 function legacyRoute(){
+ if(location.hash==='#work')location.replace('#learning')
  if(/^#(day(?:-\d+)?|shoot-\d+|story-\d+|writing|cinematography|map|footage|research)$/.test(location.hash))location.replace('./studio.html'+location.search+location.hash)
 }
 legacyRoute()
@@ -17,18 +18,18 @@ addEventListener('hashchange',legacyRoute)
 <link rel="stylesheet" href="portfolio.css">
 </head>
 <body id="top">
-<a class="skip" href="#work">Skip to work</a>
+<a class="skip" href="#learning">Skip to learning goals</a>
 <header>
 <a href="#top" aria-label="Karthik Ugge home"><img width="62" height="44" src="ku.svg" alt="KU"></a>
-<nav aria-label="Portfolio"><a href="#work">Work</a><a href="#about">About</a><a class="pill" href="https://github.com/karthikugge">GitHub <span>↗</span></a></nav>
+<nav aria-label="Portfolio"><a href="#learning">Learning</a><a href="#about">About</a><a class="pill" href="https://github.com/karthikugge">GitHub <span>↗</span></a></nav>
 </header>
 <main>
 <section class="hero" aria-labelledby="name">
 <div class="intro">
 <div class="meta"><i></i> Hyderabad, India</div>
 <h1 id="name">Karthik<br>Ugge<span>.</span></h1>
-<p>I build web apps for the things I’m learning, from Java problem solving to filmmaking.</p>
-<a href="#work" class="down"><span>↓</span> Explore my work</a>
+<p>I’m an engineering student. I want to learn how to make short films with my phone and solve problems in Java.</p>
+<a href="#learning" class="down"><span>↓</span> See my learning goals</a>
 </div>
 <div class="photo">
 <img src="portrait.png" width="421" height="422" alt="Karthik Ugge smiling, wearing clear glasses and a striped shirt">
@@ -37,35 +38,35 @@ addEventListener('hashchange',legacyRoute)
 <div class="badge" aria-hidden="true">&lt;/&gt;</div>
 </div>
 </section>
-<section id="work">
-<div class="sectionHead"><h2>Selected work</h2><span class="meta">01 — 03</span></div>
+<section id="learning">
+<div class="sectionHead"><h2>What I want to learn</h2></div>
 <div class="grid">
 <article>
-<a class="project" href="studio.html" aria-label="Open Trimlune">
+<a class="project" href="studio.html" aria-label="Filmmaking practice in Trimlune">
 <div class="cover film"><img src="brand/trimlune.svg" alt=""><div class="strip"><img src="story-scenes/day-06.jpg" alt=""><img src="story-scenes/day-01.jpg" alt=""><img src="story-scenes/day-21.jpg" alt=""></div></div>
-<h3>Trimlune <span>↗</span></h3></a>
-<p>A filmmaking workspace with daily edit briefs, phone camera exercises and a writing desk that saves drafts locally.</p>
-<div class="links"><a href="studio.html">Editing</a><a href="studio.html#cinematography">Camera</a><a href="studio.html#writing">Writing</a><a href="https://github.com/karthikugge/trimlune">Source ↗</a></div>
+<h3>Filmmaking <span>↗</span></h3></a>
+<p>My goal is to write a short scene, shoot it on my phone and edit it in Premiere Pro. Trimlune has daily exercises for each step.</p>
+<div class="links"><a href="studio.html">Editing</a><a href="studio.html#cinematography">Camera</a><a href="studio.html#writing">Writing</a></div>
 <small>Scene illustrations are AI-generated.</small>
 </article>
 <article>
-<a class="project" href="placement.html" aria-label="Open PlaceDesk">
+<a class="project" href="placement.html" aria-label="Interview preparation in PlaceDesk">
 <div class="cover desk" aria-hidden="true"><strong>&lt;/&gt; PlaceDesk</strong><div class="terminal"><b>● ● ●　　SQL Lab</b><code><em>SELECT</em> skill, <em>COUNT</em>(*)<br><em>FROM</em> practice<br><em>GROUP BY</em> skill<span>▌</span></code></div></div>
-<h3>PlaceDesk <span>↗</span></h3></a>
-<p>A 90-day interview prep tool that brings Java practice, a SQL lab and application tracking into a single dashboard.</p>
-<div class="links"><a href="placement.html">Open dashboard ↗</a></div>
+<h3>Interview preparation <span>↗</span></h3></a>
+<p>I want to get comfortable writing SQL queries and explaining my Java code in interviews. PlaceDesk has a 90-day practice plan.</p>
+<div class="links"><a href="placement.html">View practice plan ↗</a></div>
 </article>
 <article class="wide">
 <a class="project" href="https://github.com/karthikugge/DSA">
 <div class="nodes" aria-hidden="true">1 → 4 → 2</div>
-<div><h3>Java algorithms <span>↗</span></h3><p>My collection of Java solutions, including linked list cycles, sorting and two-sum problems.</p></div></a>
+<div><h3>Java algorithms <span>↗</span></h3><p>I want to learn how to spot cycles in linked lists, compare sorting algorithms and solve two-sum problems.</p></div></a>
 </article>
 </div>
 </section>
 <section id="about">
 <h2>About me</h2>
 <div><p>I’m Karthik, an electronics and communication engineering student at Sreenidhi Institute of Science and Technology in Hyderabad.</p>
-<p>I started Trimlune to give myself a daily editing challenge. With just my phone for filming, I wanted a place to practice framing a shot, writing a scene and cutting it together.</p>
+<p>I keep my study plans and practice prompts here so I can pick a topic and find the next exercise.</p>
 <a class="pill" href="https://github.com/karthikugge">Find me on GitHub <span>↗</span></a></div>
 </section>
 </main>
