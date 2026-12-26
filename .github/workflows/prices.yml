@@ -1,0 +1,31 @@
+name: MaskMan price checks
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['maskman/feeds.js', 'maskman/update.cjs', '.github/workflows/prices.yml']
+permissions:
+  contents: write
+concurrency: maskman-feed
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Collect prices
+        id: collect
+        continue-on-error: true
+        run: node maskman/update.cjs
+      - name: Store verified observations
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- maskman/prices.json
+          git diff --staged --quiet || (git commit -m "Record MaskMan store prices" && git push)
+      - if: steps.collect.outcome == 'failure'
+        run: exit 1
