@@ -114,7 +114,8 @@ async function navigate(){
  const viaMenu=fromNav
  fromNav=false
  const hash=location.hash.slice(1)
- const page=['map','research','footage'].includes(hash)?hash:'day'
+ const page=pageFor(hash)
+ const jumpToShoot=page==='cinematography'&&hash.startsWith('shoot-')
  const cross=page!==document.body.dataset.page
  const jumpToTask=page==='day'&&!viaMenu&&hash.startsWith('day-')
  const transition=cross&&!reduceMotion.matches&&!jumpToTask
@@ -139,7 +140,8 @@ async function navigate(){
  }
  render()
  stage.inert=false
- if(jumpToTask)$('.layout').scrollIntoView({behavior:'instant'})
+ if(jumpToShoot)$('.shootPanel').scrollIntoView({behavior:'instant'})
+ else if(jumpToTask)$('.layout').scrollIntoView({behavior:'instant'})
  else scrollTo({top:0,behavior:'instant'})
  if(transition&&!reduceMotion.matches){
   const timing={duration:820,delay:165,easing:'cubic-bezier(.72,0,.16,1)',fill:'backwards'}
@@ -149,7 +151,7 @@ async function navigate(){
   }else enter($('.layout'),530,60)
  }
  animateView(false,transition)
- const heading=jumpToTask?$('.top h2'):$('h1')
+ const heading=jumpToShoot?$('.camBar h2'):jumpToTask?$('.top h2'):$('h1')
  heading.tabIndex=-1
  heading.focus({preventScroll:true})
 }

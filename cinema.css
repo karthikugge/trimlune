@@ -1,0 +1,70 @@
+@media(min-width:861px){#menu,#menu nav,footer nav{gap:clamp(12px,2.1vw,36px)}#menu a,footer nav a{white-space:nowrap}}
+@media(min-width:861px) and (max-width:1080px){#menu,#menu nav,footer nav{gap:12px}#menu a,#menu #course,footer nav a{font-size:13px}}
+@media(max-width:480px){.compactLinks a{font-size:clamp(10px,2.95vw,13px)}}
+.cameraLab{margin:0 auto 60px}
+.camHero,.camBar,.camCaption,.camControls,.camTabs,#lightbox form{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.camHero{color:#14131b;padding:26px 0 36px;gap:30px}
+.camHero h1{font-size:clamp(34px,5vw,78px);line-height:1.08;letter-spacing:-.05em;margin:12px 0;font-weight:550}
+.camHero p,.camHero small{color:inherit;max-width:59ch}
+.cameraProgress{min-width:240px}
+.cameraProgress progress{margin:10px 0;background:#14131b25}
+.cameraProgress progress::-webkit-progress-bar{background:#14131b25}
+.cameraProgress progress::-webkit-progress-value{background:#201934}
+.shootPanel,.cameraSources,#lightbox{background:#191a1e;color:#f8f8fc;border:1px solid #ffffff22;padding:clamp(18px,2.4vw,36px);border-radius:22px;scroll-margin:12px}
+.camBar{padding-bottom:22px;border-bottom:var(--rule);margin-bottom:24px}
+.cameraLab h2{font-size:clamp(22px,2.15vw,34px);line-height:1.2;letter-spacing:-.035em;font-weight:570}
+.camBar small,.camSteps small{display:block;font:500 12px var(--mono);color:var(--accent);margin-bottom:8px;text-transform:uppercase}
+.camBar select,.cameraLab button,.camControls a{color:inherit;background:#292a31;border:1px solid #ffffff24;font:550 14px var(--sans);border-radius:12px;min-height:44px;padding:10px 14px;max-width:100%;cursor:pointer}
+.camBar select{width:min(30%,335px);font-size:16px}
+.camColumns{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:4%}
+.camTabs{justify-content:start;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.cameraLab button:is(:hover,:focus-visible),.camControls a:hover{background:#433b55;text-decoration:none}
+.cameraLab button[aria-pressed=true],#filmed{background:#c3afff;color:#161224}
+#filmed[aria-pressed=true]{background:var(--mint)}
+.viewfinder,.still{aspect-ratio:2;display:block;overflow:hidden;position:relative;border-radius:12px;width:100%}
+.still:before{content:"";position:absolute;inset:-1%;background:url(phone-shots.png) no-repeat;background-size:300% 400%;background-position:calc(var(--col)*50%) calc(var(--row)*100% / 3)}
+.camExamples .viewfinder{touch-action:pan-y pinch-zoom}
+.guides:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent calc(100% - 1px),#fff9 0) 0 0/33.333% 100%,linear-gradient(transparent calc(100% - 1px),#fff9 0) 0 0/100% 33.333%;pointer-events:none}
+.camCaption{margin:10px 0}
+.camCaption small,.photoIndex p,#lightbox small{color:var(--muted)}
+.cameraLab p,.cameraLab li{line-height:1.6}
+.camSteps h3{font-size:22px}
+.camSteps ol{padding-left:24px}
+.camSteps li{padding-left:6px;margin-bottom:12px}
+.camSteps li::marker{font-family:var(--mono);color:var(--accent)}
+.camCheck{background:#1b332f;padding:16px;border-radius:14px}
+.camCheck b{color:var(--mint)}
+.camCheck p{margin-top:4px}
+.camControls{margin:20px 0;justify-content:start;flex-wrap:wrap;gap:7px}
+.camControls #filmed{flex:1}
+.cameraLab a:not(.camControls a){color:#cfbbff;display:inline}
+.cameraLab details{border-top:var(--rule);padding:16px 0}
+.cameraLab summary{cursor:pointer;font-weight:550}
+.cameraLab details p{margin:10px 0;color:#d0cfdb}
+.camExamples details{margin-top:20px}
+.photoIndex,.cameraSources{margin-top:40px}
+.photoIndex p,.cameraSources>p,#lightbox p{margin:10px 0 20px;max-width:75ch}
+.camGallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.camGallery button{display:block;padding:5px;background:#1b1c22;text-align:left}
+.camGallery button>span:last-child{display:block;padding:10px}
+#lightbox{width:min(92vw,860px)}
+#lightbox form{margin-bottom:16px}
+#lightbox::backdrop{background:#080812cf;backdrop-filter:blur(8px)}
+@media(max-width:860px){
+ .camHero,.camBar{align-items:stretch;flex-direction:column;gap:15px}
+ .camBar select{width:100%}
+ .camColumns{grid-template-columns:100%;gap:18px}
+ .camGallery{grid-template-columns:repeat(2,1fr);gap:9px}
+ .camHero{padding-top:8px;padding-bottom:22px}
+ .camHero h1{font-size:clamp(29px,9vw,54px)}
+ .camTabs button,.camControls a,.camCaption button{font-size:13px;padding:8px 10px}
+ .camCaption small{font-size:12px}
+ .cameraProgress{min-width:0}
+ .camGallery button>span:last-child{font-size:13px;padding:8px 3px}
+}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.paused) .viewfinder .still{animation:focusIn .35s ease-out}
+ @keyframes focusIn{from{opacity:.4;transform:scale(1.03)}}
+ body:not(.paused) .camGallery button{transition:transform .3s}
+ body:not(.paused) .camGallery button:hover{transform:translateY(-4px)}
+}

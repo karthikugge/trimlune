@@ -8,7 +8,7 @@ function icon(k){return '<svg aria-hidden="true" width="19" height="19" viewBox=
 let saved=true,done=new Set(),tasks=new Set(),last=1
 try{let x=JSON.parse(localStorage.getItem('editlab-v1')||'{}');done=new Set(x.done);tasks=new Set(x.tasks);last=x.last||1}catch{saved=false}
 function save(){try{localStorage.setItem('editlab-v1',JSON.stringify({done:[...done],tasks:[...tasks],last}))}catch{saved=false}}
-const nav=[['day','Challenge','calendar'],['map','Course map','map'],['footage','Footage','film'],['research','Research','paper']]
+const nav=[['day','Challenge','calendar'],['cinematography','Cinematography','film'],['map','Course map','map'],['footage','Footage','film'],['research','Research','paper']]
 function link(url,name){return '<a target="_blank" rel="noopener" href="'+url+'">'+name+icon('out')+'</a>'}
 $('#course').href=course.url;$('#course').innerHTML='Open Udemy '+icon('out')
 function to(n,txt){return '<a href="#day-'+n+'">'+txt+'</a>'}
@@ -79,7 +79,7 @@ ${outputBrief(d)}
 function syncNavigation(page){
  for(const bar of document.querySelectorAll('nav')){
   if(!bar.querySelector('[data-id]')){
-   bar.innerHTML=nav.map(([id,name,k])=>`<a data-id="${id}" href="#${id}">${icon(k)}${name}</a>`).join('')
+   bar.innerHTML=nav.map(([id,name,k])=>`<a data-id="${id}" href="#${id}">${icon(k)}${id==='cinematography'&&bar.classList.contains('compactLinks')?'Shoot':name}</a>`).join('')
    if(bar.closest('footer')){
     const external=$('#course').cloneNode(true)
     external.removeAttribute('id')
@@ -95,14 +95,16 @@ function syncNavigation(page){
  }
  document.querySelectorAll('.brand').forEach(link=>link.href='#day-'+last)
 }
+function pageFor(hash){return /^shoot-([1-9]|[12]\d|30)$/.test(hash)||hash==='cinematography'?'cinematography':['map','footage','research'].includes(hash)?hash:'day'}
 function render(){
-let hash=location.hash.slice(1),page=['map','footage','research'].includes(hash)?hash:'day'
+let hash=location.hash.slice(1),page=pageFor(hash)
 if(/^day-([1-9]|[12]\d|30)$/.test(hash)){last=Number(hash.slice(4));save()}
 syncNavigation(page)
 document.body.dataset.page=page
 const content=page!=='day'
-$('#app').innerHTML=content?library.make(page):dashboard()
-if(content)library.bind(page)
+$('#app').innerHTML=page==='cinematography'?cinema.page():content?library.make(page):dashboard()
+if(page==='cinematography')cinema.bind()
+else if(content)library.bind(page)
 document.title=(content?$('h1').textContent:'Day '+last+' · '+days[last-1].title)+' | Trimlune'
 }
 document.addEventListener('click',e=>{
