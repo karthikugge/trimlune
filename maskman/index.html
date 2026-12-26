@@ -1,28 +1,34 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MaskMan · Price comparison demo</title>
-<link rel="icon" href="logo.png"><link rel="stylesheet" href="demo.css">
+<title>MaskMan · India price tracker</title>
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="shop.css">
 </head><body>
 <header><a href="../index.html#maskman">← Portfolio</a><strong><img src="logo.png" alt="">MaskMan</strong><button id="saved" aria-pressed="false">♡ Saved (0)</button></header>
 <main>
 <section class="hero">
-<div><small>INTERACTIVE DEMO　 /　 INDIA</small><h1>Find your<br>best <em>deal.</em></h1>
-<p>Compare 25 sample products. Prices are illustrative and don’t update live.</p></div>
+<div><small>PRICE TRACKER　 /　 INDIA</small><h1>Find your<br>best <em>deal.</em></h1>
+<p>Track prices from boAt, Noise and Portronics. Save an item and set a target to see when it drops.</p></div>
 <img src="logo.png" alt="">
 </section>
 <section aria-label="Find products">
+<div class="row sync"><div id="sync" role="status">Checking stores…</div><button id="refresh">Refresh prices</button></div>
+<details><summary>＋ Track a product link</summary>
+<p>Paste a boAt, Noise or Portronics product URL. Include the variant in the link or we’ll follow the first available option. Links are checked while this page is open.</p>
+<form id="linkForm" class="row"><input type="url" required id="productUrl" aria-label="Product URL" placeholder="https://…/products/…"><button>Track item</button></form><p id="linkStatus" role="status"></p></details>
 <div class="filters">
-<input id="search" type="search" aria-label="Search products" placeholder="Search a product or brand…">
+<input id="search" type="search" aria-label="Search products" placeholder="Search products or describe what you need…">
 <input id="budget" type="number" min="0" inputmode="numeric" aria-label="Maximum price in rupees" placeholder="Max price (₹)">
-<select id="sort" aria-label="Sort results"><option value="default">Featured</option><option value="low">Lowest price</option><option value="high">Highest price</option><option value="discount">Biggest discount</option><option value="save">Most ₹ saved</option></select>
+<select id="sort" aria-label="Sort results"><option value="default">Featured</option><option value="low">Lowest price</option><option value="high">Highest price</option><option value="discount">Biggest discount</option><option value="save">Most ₹ saved</option></select><button id="smart">✦ AI search</button>
 </div>
+<div id="message" role="status">Try “wireless earphones under ₹2000” with AI search. MiniLM downloads on first use (tens of MB) and runs in your browser.</div>
 <div id="categories" role="group" aria-label="Category"></div>
 <div class="row"><h2 id="count" aria-live="polite"></h2><button id="reset">Reset filters</button></div>
 <div id="results"></div>
 </section>
-<footer>Demo catalog adapted from <a href="https://github.com/karthikugge/maskman/blob/5ca1e836fcd54ddb48422dfc07b8519f970a0b75/seed_demo_products.py">MaskMan sample data ↗</a>. Icons represent categories. <span id="storage">Saved items stay in this browser.</span></footer>
+<footer>Prices come from each brand’s storefront. One available variant per listing from the first 50 results per store. Confirm your variant, delivery charges and final price at checkout. Discounts use the store’s comparison price. Shared checks run every six hours for catalog items. Open tabs check every 15 minutes while visible. Your saved items and target alerts stay in this browser and are checked while this page is open. <span id="storage"></span><br><a href="https://huggingface.co/Xenova/all-MiniLM-L6-v2">MiniLM model</a> · <a href="https://github.com/karthikugge/maskman">Original MaskMan source</a></footer>
 </main>
+<dialog id="history" aria-labelledby="detailTitle"><form method="dialog"><button autofocus>Close</button></form><div id="detail"></div></dialog>
 <div id="tray" hidden><span id="status" role="status"></span><button id="clear">Clear</button><button id="compare">Compare</button></div>
-<dialog aria-labelledby="heading"><div class="row"><h2 id="heading">Compare deals</h2><form method="dialog"><button autofocus>Close</button></form></div><p>Sample prices in rupees</p><div id="comparison"></div></dialog>
-<script src="catalog.js"></script><script src="demo.js"></script></body></html>
+<dialog id="versus" aria-labelledby="heading"><div class="row"><h2 id="heading">Compare deals</h2><form method="dialog"><button autofocus>Close</button></form></div><p>Prices in rupees · Check store for stock</p><div id="comparison"></div></dialog>
+<script src="feeds.js"></script><script src="shop.js"></script><script src="links.js"></script></body></html>
