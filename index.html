@@ -1,19 +1,74 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preload" as="font" type="font/woff2" href="fonts/InterVariable.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="fonts/GeistMono-latin.woff2" crossorigin>
-<title>Trimlune · 30 Days of Premiere Pro</title>
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css">
-<link rel="stylesheet" href="motion.css?v=4"><link rel="icon" href="brand/mark.svg?v=2"><link rel="stylesheet" href="brand/identity.css?v=4">
-<link rel="stylesheet" href="review.css"><link rel="stylesheet" href="polish.css"><link rel="stylesheet" href="palette.css?v=2"><link rel="stylesheet" href="interactions.css"><link rel="stylesheet" href="library.css"><link rel="stylesheet" href="typography.css"><link rel="stylesheet" href="cinema.css"><link rel="stylesheet" href="writing.css?v=2"><body><canvas id="sky" width="240" height="176" aria-hidden="true"></canvas><div class="pageSurface" aria-hidden="true"></div><header><div class="wrap head">
-<button class="menuToggle" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><i></i><i></i><i></i></button>
-<a href="#day-1" class="brand"><img src="brand/trimlune.svg?v=2" alt="Trimlune" width="547" height="100"></a>
-<div id="menu"><nav aria-label="Main"></nav><a id="course" target="_blank" rel="noopener"></a></div>
-</div><nav class="compactLinks wrap" aria-label="Quick navigation"></nav></header>
-<div class="wrap" style="position:relative;z-index:2;padding:6px 0 14px"><a href="./placement.html" style="display:inline-flex;align-items:center;gap:10px;background:#181821;color:white;border-radius:28px;text-decoration:none;padding:10px 18px;font:600 14px system-ui"><span style="color:#cbb4ff">&lt;/&gt;</span> Placement prep · 90 days ↗</a></div>
-<main class="wrap" id="app"></main>
-<footer><canvas id="dusk" width="240" height="114" aria-hidden="true"></canvas><div class="wrap">
-<div class="footHead"><nav aria-label="Footer"></nav><a class="brand" href="#day-1"><img src="brand/trimlune.svg?v=2" alt="Trimlune" width="547" height="100"></a></div>
-<div class="footInfo"><a href="./placement.html">Placement prep ↗</a><span>Designed for independent practice · Based on Phil Ebiner / Video School</span><a download href="challenge.json">Download JSON ↓</a></div>
-</div></footer>
-<script src="data.js"></script><script src="library.js"></script><script src="phone-course.js"></script><script src="cinema.js"></script><script src="story-prompts.js?v=2"></script><script src="writing.js?v=2"></script><script src="app.js?v=9"></script><script src="motion.js?v=6"></script><script src="canvas.js?v=5"></script><script src="brand/identity.js?v=4"></script><script src="review.js?v=2"></script><script src="interactions.js?v=2"></script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karthik Ugge — Web development & visual storytelling</title>
+<meta name="description" content="Portfolio of Karthik Ugge. Explore Trimlune, PlaceDesk and Java problem solving.">
+<script>
+function legacyRoute(){
+ if(/^#(day(?:-\d+)?|shoot-\d+|story-\d+|writing|cinematography|map|footage|research)$/.test(location.hash))location.replace('./studio.html'+location.search+location.hash)
+}
+legacyRoute()
+addEventListener('hashchange',legacyRoute)
+</script>
+<link rel="preload" href="fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="ku.svg">
+<link rel="stylesheet" href="portfolio.css">
+</head>
+<body id="top">
+<a class="skip" href="#work">Skip to work</a>
+<header>
+<a href="#top" aria-label="Karthik Ugge home"><img width="62" height="44" src="ku.svg" alt="KU"></a>
+<nav aria-label="Portfolio"><a href="#work">Work</a><a href="#about">About</a><a class="pill" href="https://github.com/karthikugge">GitHub <span>↗</span></a></nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="name">
+<div class="intro">
+<div class="meta"><i></i> Hyderabad, India</div>
+<h1 id="name">Karthik<br>Ugge<span>.</span></h1>
+<p>I build web apps for the things I’m learning, from Java problem solving to filmmaking.</p>
+<a href="#work" class="down"><span>↓</span> Explore my work</a>
+</div>
+<div class="photo">
+<img src="portrait.png" width="421" height="422" alt="Karthik Ugge smiling, wearing clear glasses and a striped shirt">
+<svg class="spark" viewBox="0 0 108 108" aria-hidden="true"><path d="M54 0v108M0 54h108M16 16l76 76M16 92l76-76" stroke="currentColor" stroke-width="17"/></svg>
+<svg class="ink" viewBox="0 0 180 100" fill="none" aria-hidden="true"><path d="M5 29C66 3 96 38 74 58S32 35 74 37Q111 36 168 85M132 82L169 86L157 51" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="badge" aria-hidden="true">&lt;/&gt;</div>
+</div>
+</section>
+<section id="work">
+<div class="sectionHead"><h2>Selected work</h2><span class="meta">01 — 03</span></div>
+<div class="grid">
+<article>
+<a class="project" href="studio.html" aria-label="Open Trimlune">
+<div class="cover film"><img src="brand/trimlune.svg" alt=""><div class="strip"><img src="story-scenes/day-06.jpg" alt=""><img src="story-scenes/day-01.jpg" alt=""><img src="story-scenes/day-21.jpg" alt=""></div></div>
+<h3>Trimlune <span>↗</span></h3></a>
+<p>A filmmaking workspace with daily edit briefs, phone camera exercises and a writing desk that saves drafts locally.</p>
+<div class="links"><a href="studio.html">Editing</a><a href="studio.html#cinematography">Camera</a><a href="studio.html#writing">Writing</a><a href="https://github.com/karthikugge/trimlune">Source ↗</a></div>
+<small>Scene illustrations are AI-generated.</small>
+</article>
+<article>
+<a class="project" href="placement.html" aria-label="Open PlaceDesk">
+<div class="cover desk" aria-hidden="true"><strong>&lt;/&gt; PlaceDesk</strong><div class="terminal"><b>● ● ●　　SQL Lab</b><code><em>SELECT</em> skill, <em>COUNT</em>(*)<br><em>FROM</em> practice<br><em>GROUP BY</em> skill<span>▌</span></code></div></div>
+<h3>PlaceDesk <span>↗</span></h3></a>
+<p>A 90-day interview prep tool that brings Java practice, a SQL lab and application tracking into a single dashboard.</p>
+<div class="links"><a href="placement.html">Open dashboard ↗</a></div>
+</article>
+<article class="wide">
+<a class="project" href="https://github.com/karthikugge/DSA">
+<div class="nodes" aria-hidden="true">1 → 4 → 2</div>
+<div><h3>Java algorithms <span>↗</span></h3><p>My collection of Java solutions, including linked list cycles, sorting and two-sum problems.</p></div></a>
+</article>
+</div>
+</section>
+<section id="about">
+<h2>About me</h2>
+<div><p>I’m Karthik, an electronics and communication engineering student at Sreenidhi Institute of Science and Technology in Hyderabad.</p>
+<p>I started Trimlune to give myself a daily editing challenge. With just my phone for filming, I wanted a place to practice framing a shot, writing a scene and cutting it together.</p>
+<a class="pill" href="https://github.com/karthikugge">Find me on GitHub <span>↗</span></a></div>
+</section>
+</main>
+<footer><b>Karthik Ugge</b><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
