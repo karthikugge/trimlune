@@ -51,7 +51,7 @@ export function createPortfolio(folder,origin){
     if(req.method!=='GET'||!files.has(file))return error(404,'Not found')
     if(file==='inbox.html')res.setHeader('Content-Security-Policy',"default-src 'self'; style-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
     let data=readFileSync(new URL(file,import.meta.url))
-    if(file==='index.html')data=data.toString().replace('<body id="top">','<body id="top" data-backend>')
+    if(file==='index.html' && (data.includes('name="portfolio-api" content=""')||process.env.PORTFOLIO_LOCAL_ONLY==='1'))data=data.toString().replace('<body id="top">','<body id="top" data-backend>')
     res.setHeader('Content-Type',types[file.split('.').pop()])
     res.end(data);return
    }
