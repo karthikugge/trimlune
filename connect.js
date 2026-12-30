@@ -4,6 +4,9 @@
  const local=document.body.hasAttribute('data-backend')
  const endpoint=document.querySelector('[name="portfolio-api"]').content
  const root=local?'/api':endpoint
+ const apiKey=$('[name="portfolio-public-key"]').content
+ const headers=local?{}:{apikey:apiKey}
+ if(!local&&endpoint&&!apiKey.startsWith('sb_publishable_'))return
  async function activity(){
   const out=$('#repo')
   try{
@@ -25,7 +28,7 @@
   $('#consent').hidden=!guest
   fields.consent.required=guest
   fields.body.maxLength=guest?350:2000
-  $('#notice').textContent=guest?'Up to 350 characters. Leave out contact details. Only approved notes appear here.':'Only Karthik can read your message and reply email. Private messages expire after 90 days.'
+  $('#notice').textContent=guest?'Up to 350 characters. Leave out contact details. Only approved notes appear here.':local?'This stays in the local inbox for up to 90 days.':'Your message and reply email go to the private portfolio inbox. They won’t appear in the guestbook.'
   form.querySelector('button').textContent=guest?'Submit for review ↗':'Send message ↗'
   status.textContent=''
  }
@@ -33,7 +36,7 @@
  change()
  async function refresh(){
   try{
-   const r=await fetch(root+'/guestbook',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(7000)})
+   const r=await fetch(root+'/guestbook',{headers,cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(7000)})
    if(!r.ok)throw Error()
    const rows=await r.json()
    if(!Array.isArray(rows))throw Error()
@@ -57,7 +60,7 @@
   const button=form.querySelector('button')
   button.disabled=true;status.textContent='Sending…'
   try{
-   const r=await fetch(root+'/messages',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',signal:AbortSignal.timeout(10000),body:JSON.stringify(data)})
+   const r=await fetch(root+'/messages',{method:'POST',headers:{...headers,'Content-Type':'application/json'},credentials:'omit',signal:AbortSignal.timeout(10000),body:JSON.stringify(data)})
    const result=await r.json()
    if(!r.ok||result.saved!==true){status.textContent=result.error||'Could not save your message.';return}
    form.reset();change()

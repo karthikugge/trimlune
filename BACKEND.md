@@ -6,15 +6,14 @@ The server binds only to loopback. The owner page is at /inbox. Open the local f
 
 The local database is ~/.karthik-portfolio/messages.sqlite. Stop the server before backing up that directory. A software restart clears in-memory rate limits. Do not expose this preview directly to the internet. Public deployment needs HTTPS, abuse controls and a dedicated private administration flow.
 
-## Optional Supabase connection
+## Hosted portfolio
 
-No hosted resources are created by this project. GitHub Pages shows the portfolio and a best-effort public GitHub activity summary without requiring a database. The visitor form is hidden until a working guestbook endpoint responds.
+Apply the migration only in the designated portfolio project. Deploy the portfolio-contact Edge Function. The handler checks the public application key and allowed origin before processing anonymous messages. A publishable key identifies the application, not an administrator.
 
-When your own public Edge Function is ready, set the portfolio-api meta content in index.html to its HTTPS URL ending in /functions/v1/your-function with no trailing slash. The local Node preview always uses its own API. A static preview uses the configured URL. Never put privileged keys in HTML. The browser contract is as follows.
+Configure portfolio-api and portfolio-public-key in index.html using the function URL and the public publishable key. Keep administrative credentials out of the client. The local Node server uses a separate inbox. The contact form stays hidden if the guestbook is unavailable on first load.
 
-- GET /guestbook returns a JSON array containing only name, body and created for approved guest entries. An empty array enables the form.
-- POST /messages accepts JSON with kind, name, body, website (empty honeypot) and consent. Private messages require email. Guest messages require affirmative consent and no email. Return 201 with {"saved":true} on success or a 4xx response with {"error":"..."} on validation errors.
-- Handle OPTIONS for JSON posts and allow the portfolio origin. Validate and rate-limit on the server. The anonymous endpoints must never return private messages or accept approval state. Enforce the same field lengths and retention as the local server.
-- Keep records private with row-level security and restrict moderation to an authenticated owner. The local /inbox manages local messages only. It does not connect to Supabase. Configure hosted moderation separately before enabling public submissions.
+## Reviewing messages
 
-Reference [Supabase function authentication](https://supabase.com/docs/guides/functions/auth-headers).
+Open ku_portfolio_notes in Supabase Table Editor. Restrict project membership to trusted people. New rows have state new. For a guest note, set state to published to make it visible or archived to hide it. Private entries cannot be published. Reply from your email client. No automatic email is sent.
+
+The hosted database does not copy the local inbox or enforce its 90-day expiration. Review and remove old messages in Table Editor. The public list shows at most 24 approved notes. The function limits submissions, checks for duplicates and never returns email addresses.

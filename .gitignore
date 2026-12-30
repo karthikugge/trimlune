@@ -8,3 +8,5 @@
 .env.*
 Thumbs.db
 .DS_Store
+/supabase/.temp/
+/supabase/.branches/
