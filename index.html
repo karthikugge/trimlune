@@ -14,7 +14,7 @@ addEventListener('hashchange',legacyRoute)
 </script>
 <link rel="preload" href="fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="ku.svg">
-<link rel="stylesheet" href="portfolio.css?v=6">
+<link rel="stylesheet" href="portfolio.css?v=7">
 <link rel="stylesheet" href="play.css?v=2">
 <script defer src="play.js?v=2"></script>
 </head>
@@ -22,7 +22,7 @@ addEventListener('hashchange',legacyRoute)
 <a class="skip" href="#maskman">Skip to featured work</a>
 <header>
 <a class="monogram" href="#top" aria-label="Karthik Ugge home"><img width="52" height="34" src="ku.svg" alt=""><span></span></a>
-<nav aria-label="Portfolio"><a href="#maskman">Work</a><a href="#learning">Learning</a><a href="#about">About</a></nav>
+<nav aria-label="Portfolio"><a href="#maskman">Work</a><a href="#skills">Skills</a><a href="#about">About</a></nav>
 <a class="github" href="https://github.com/karthikugge">GitHub <span>↗</span></a>
 </header>
 <main>
@@ -62,9 +62,25 @@ addEventListener('hashchange',legacyRoute)
 <div class="links"><a href="https://karthikugge.github.io/maskman/">Open MaskMan ↗</a><a href="maskman/index.html">Live price tracker ↗</a><a href="https://github.com/karthikugge/maskman">Source code ↗</a></div></div>
 <a class="maskArt" href="https://karthikugge.github.io/maskman/" aria-label="Launch MaskMan storefront"><div class="screen" aria-hidden="true"><div class="browserbar"><b>● ● ●</b>MaskMan <span>♡ Saved</span></div><div class="demo"><strong>Find your<br>best <em>deal.</em></strong><img src="maskman/logo.png" alt=""></div><div class="searchbar">Wireless earphones under ₹2000 <b>✦ AI search</b></div></div></a>
 </section>
-<section id="learning">
-<div class="chapter">02 / Learning</div><div class="sectionHead"><h2>What I’m learning<span>.</span></h2></div>
+<section id="learning" aria-labelledby="skillsTitle">
+<div class="chapter" id="skills">02 / Profile</div>
+<div class="sectionHead"><h2 id="skillsTitle">Skills &amp; interests<span>.</span></h2></div>
 <div class="grid">
+<article class="profile">
+<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M17 15 4 28l13 13M39 15l13 13-13 13M33 6 23 50"/></svg>
+<h3>Skills I’m building</h3>
+<details open><summary>Web development</summary><p>I’m using HTML, CSS and JavaScript to build responsive layouts, interactive project previews and small browser experiments.</p></details>
+<details><summary>Java &amp; data structures</summary><p>I’m practicing arrays, linked lists and sorting in Java. Try the insertion sort exercise below to see how the numbers move.</p></details>
+<details><summary>SQL &amp; databases</summary><p>I’m learning how to query product records, spot duplicate links and organize a catalog in PostgreSQL.</p></details>
+</article>
+<article class="profile interests">
+<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M5 18V6h13m20 0h13v12M5 38v12h13m20 0h13V38"/><circle cx="28" cy="28" r="13"/><path d="m25 23 8 5-8 5z"/></svg>
+<h3>What interests me</h3>
+<details open><summary>Phone cinematography</summary><p>I want to shoot the same scene from different angles with my phone and see how framing changes the mood.</p></details>
+<details><summary>Editing &amp; colour grading</summary><p>I’m exploring how timing, sound and colour work together in Premiere Pro, from a first cut to a finished short film.</p></details>
+<details><summary>Story writing</summary><p>I like starting with an ordinary moment and asking what could change it. My goal is to write scenes I can film myself.</p></details>
+<details><summary>Electronics &amp; AI search</summary><p>With MaskMan, I’m exploring how people can find electronics by describing what they need and what they can spend.</p></details>
+</article>
 <article class="wide" id="algorithms">
 <a class="project" href="https://github.com/karthikugge/DSA">
 <div class="nodes" aria-hidden="true">1 → 4 → 2</div>

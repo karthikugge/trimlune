@@ -138,3 +138,17 @@ h1 span,h2 span,.asterisk{color:var(--blue)}
 @media(max-width:370px){nav{gap:10px}header{font-size:12px}.github{padding:7px 9px}.place{bottom:61vw}}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
+.profile{background:#e1ebff;padding:clamp(22px,3vw,50px);border-radius:24px;--accent:#214ce3}
+.profile.interests{background:#eee6fc;--accent:#773fc1}
+.profile svg{width:46px;fill:none;stroke:var(--accent);stroke-width:4;stroke-linejoin:round;stroke-linecap:round}
+.profile h3{margin:18px 0 30px}
+.profile details{border-top:var(--rule)}
+.profile summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 0;font-size:clamp(17px,1.5vw,24px);font-weight:560;letter-spacing:-.035em;list-style:none;cursor:pointer}
+.profile summary::-webkit-details-marker{display:none}
+.profile summary:after{content:'+';color:var(--accent);font-size:26px;font-weight:400;line-height:1;transition:transform .22s}
+.profile details[open] summary:after{transform:rotate(45deg)}
+.profile summary:hover,.profile details[open] summary{color:var(--accent)}
+.profile summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.profile p{color:#3a3d48;max-width:48ch;margin:0 0 22px}
+@media(prefers-reduced-motion:no-preference){.profile details[open] p{animation:enter .25s ease-out}}
+@media(max-width:700px){#skillsTitle{font-size:8.6vw}.profile h3{margin:10px 0 20px}.profile svg{width:36px}}
