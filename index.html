@@ -15,7 +15,10 @@ addEventListener('hashchange',legacyRoute)
 </script>
 <link rel="preload" href="fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="ku.svg">
-<link rel="stylesheet" href="portfolio.css?v=4">
+<link rel="stylesheet" href="portfolio.css?v=5">
+<link rel="stylesheet" href="play.css">
+<script defer src="story-prompts.js"></script>
+<script defer src="play.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#maskman">Skip to featured work</a>
@@ -26,6 +29,8 @@ addEventListener('hashchange',legacyRoute)
 </header>
 <main>
 <section class="hero" aria-labelledby="name">
+<canvas id="bits" aria-hidden="true"></canvas>
+<div class="scene" aria-hidden="true"></div>
 <h1 id="name">Karthik Ugge<span>.</span></h1>
 <div class="photo">
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
@@ -44,6 +49,16 @@ addEventListener('hashchange',legacyRoute)
 <text><textPath href="#ring" textLength="275">MORE ABOUT ME ✦ MORE ABOUT ME ✦ </textPath></text></svg>
 <svg viewBox="0 0 64 64" class="smile" aria-hidden="true"><g fill="currentColor"><ellipse cx="22" cy="21" rx="4" ry="9"/><ellipse cx="42" cy="21" rx="4" ry="9"/></g><path d="M9 35Q30 72 55 35" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
 </a>
+<div class="mixer" hidden>
+<button class="step" aria-label="Previous scene" hidden>←</button>
+<div role="group" aria-label="Portfolio view" class="modes">
+<button aria-pressed="true" data-view="portrait"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Portrait</button>
+<button aria-pressed="false" data-view="code"><svg viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>Code</button>
+<button aria-pressed="false" data-view="cinema"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 9 5 3-5 3z"/></svg>Cinema</button>
+</div>
+<button class="step" aria-label="Next scene" hidden>→</button>
+</div>
+<div class="caption" aria-live="polite"></div>
 <div class="place"><span><i></i>Hyderabad, India</span><time id="clock">IST</time></div>
 </section>
 <div class="chapter"><span>01 / Featured work</span><span>Web development</span></div>
@@ -63,7 +78,7 @@ addEventListener('hashchange',legacyRoute)
 <h3>Filmmaking <span>↗</span></h3></a>
 <p>My goal is to write a short scene, shoot it on my phone and edit it in Premiere Pro. Trimlune has daily exercises for each step.</p>
 <div class="links"><a href="studio.html">Editing</a><a href="studio.html#cinematography">Camera</a><a href="studio.html#writing">Writing</a></div>
-<small>Scene illustrations are AI-generated.</small>
+<button class="shuffle" hidden>⤨ Surprise me with a scene</button><small>Scene illustrations are AI-generated.</small>
 </article>
 <article>
 <a class="project" href="placement.html" aria-label="Interview preparation in PlaceDesk">
@@ -72,10 +87,14 @@ addEventListener('hashchange',legacyRoute)
 <p>I want to get comfortable writing SQL queries and explaining my Java code in interviews. PlaceDesk has a 90-day practice plan.</p>
 <div class="links"><a href="placement.html">View practice plan ↗</a></div>
 </article>
-<article class="wide">
+<article class="wide" id="algorithms">
 <a class="project" href="https://github.com/karthikugge/DSA">
 <div class="nodes" aria-hidden="true">1 → 4 → 2</div>
 <div><h3>Java algorithms <span>↗</span></h3><p>I want to learn how to spot cycles in linked lists, compare sorting algorithms and solve two-sum problems.</p></div></a>
+<div class="sorter" hidden>
+<div><b>Try insertion sort</b><p aria-live="polite">Step through the list to put the numbers in order.</p></div>
+<div class="numbers" aria-label="List to sort"></div>
+<button class="advance">Step forward →</button><button class="reset">Shuffle</button></div>
 </article>
 </div>
 </section>
