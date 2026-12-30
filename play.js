@@ -3,9 +3,8 @@
  const $=s=>document.querySelector(s)
  const hero=$('.hero'),mix=$('.mixer'),views=[...mix.querySelectorAll('[data-view]')]
  const reduced=matchMedia('(prefers-reduced-motion: reduce)')
- const intro=$('.intro p'),cta=$('.down'),bio=intro.textContent,scene=$('.scene')
- const plots=storyCourse.plots
- let index=0,mode='portrait',frame,visible=true
+ const intro=$('.intro p'),cta=$('.down'),bio=intro.textContent
+ let mode='portrait',frame,visible=true
  const canvas=$('#bits'),ctx=canvas.getContext('2d')
  let width,height,px=-500,py=-500,last=0
  function draw(t=0){
@@ -63,47 +62,27 @@
  })
  function show(next){
   mode=next
-  const film=next==='cinema',code=next==='code',plot=plots[index]
-  document.body.classList.toggle('cinema',film)
+  const code=next==='code'
   document.body.classList.toggle('code',code)
   views.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===next)))
-  mix.querySelectorAll('.step').forEach(b=>b.hidden=!film)
-  intro.textContent=film?plot.title:code?'I’m learning Java by taking algorithms apart, one step at a time.':bio
-  cta.firstChild.nodeValue=film?'Open writing prompt ':code?'Try insertion sort ':'Explore my work '
-  cta.href=film?'studio.html#story-'+plot.day:code?'#algorithms':'#maskman'
-  cta.lastElementChild.textContent=film?'↗':'↓'
-  $('.caption').textContent=film?'Scene '+plot.day+' / '+plots.length+' · AI illustration':''
-  if(film)scene.style.backgroundImage='url("'+plot.image.src+'")'
+  intro.textContent=code?'I’m learning Java by taking algorithms apart, one step at a time.':bio
+  cta.firstChild.nodeValue=code?'Try insertion sort ':'Explore my work '
+  cta.href=code?'#algorithms':'#maskman'
   if(!reduced.matches){
    const frames=[{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'translateY(0)'}]
    intro.animate(frames,{duration:380,easing:'ease-out'})
-   if(film)scene.animate([{opacity:.45},{opacity:1}],{duration:430})
   }
   resize()
  }
  views.forEach(b=>b.onclick=()=>show(b.dataset.view))
- function change(n){index=(index+n+plots.length)%plots.length;show('cinema')}
- mix.querySelectorAll('.step').forEach((b,i)=>b.onclick=()=>change(i?1:-1))
  mix.onkeydown=e=>{
   if(!['ArrowLeft','ArrowRight'].includes(e.key))return
   e.preventDefault()
   const n=e.key==='ArrowRight'?1:-1
-  if(e.target.classList.contains('step')){change(n);return}
-  else views[(views.indexOf(e.target)+n+views.length)%views.length].click()
+  views[(views.indexOf(e.target)+n+views.length)%views.length].click()
   views.find(b=>b.dataset.view===mode).focus({preventScroll:true})
  }
- let start
- hero.addEventListener('touchstart',e=>{start=e.touches[0]},{passive:true})
- hero.addEventListener('touchend',e=>{
-  if(mode!=='cinema'||!start)return
-  const end=e.changedTouches[0],dx=end.clientX-start.clientX
-  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(end.clientY-start.clientY)*2)change(dx>0?-1:1)
- },{passive:true})
- $('.shuffle').onclick=()=>{
-  change(1+Math.floor(Math.random()*(plots.length-1)))
-  views[2].focus({preventScroll:true});window.scrollTo(0,0)
- }
- mix.hidden=$('.shuffle').hidden=false
+ mix.hidden=false
 
  const row=$('.numbers'),message=$('.sorter p'),advance=$('.advance')
  let values=[6,2,9,4,1,7],cursor=1

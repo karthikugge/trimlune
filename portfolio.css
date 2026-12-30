@@ -18,23 +18,11 @@ p{color:#50504c;font-size:clamp(16px,1.28vw,20px);font-weight:450;text-wrap:pret
 .sectionHead{padding:34px 0}
 h2{font-size:clamp(38px,4.5vw,72px);line-height:1.04;letter-spacing:-.05em;font-weight:590}
 .grid,#about{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 2.5vw}
-.cover{aspect-ratio:1.52;border-radius:25px;overflow:hidden;position:relative;display:flex;justify-content:center;align-items:flex-start;padding-top:10%}
-.film{background:#c3abff}
-.film>img{width:58%}
-.strip{position:absolute;display:flex;top:48%;transform:rotate(-9deg);width:146%;gap:1%;background:#15151a;padding:4% 0}
-.strip:before,.strip:after{content:'';position:absolute;width:100%;height:5%;top:4%;background:repeating-linear-gradient(90deg,#c3abff 0 1.4%,transparent 1.4% 2.6%)}
-.strip:after{top:auto;bottom:4%}
-.strip img{width:32.67%}
-.desk{background:#97dfcb;background-image:radial-gradient(#15211922 1px,transparent 1px);background-size:16px 16px}
-.desk strong{font-size:clamp(28px,4.2vw,62px);line-height:1.1;letter-spacing:-.052em}
-.terminal{position:absolute;top:43%;width:78%;padding:5% 6% 12%;border-radius:18px;transform:rotate(5deg);background:#1b1b23;color:#fff;box-shadow:0 8px 0 #56516f;font:clamp(13px,1.5vw,22px)/1.6 Geist,monospace}
-.terminal b{display:block;color:#c0bcce;font-size:.75em;padding-bottom:6%;font-weight:400}
-.terminal em{font-style:normal;color:#bea6ff}.terminal span{color:#97dfcb}
 h3{font-size:clamp(27px,2.6vw,40px);letter-spacing:-.055em;font-weight:600;margin:18px 0 6px}
 .links{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 8px}
 .links a{font-size:14px;border:var(--rule);border-radius:24px;padding:10px 16px}
 small{color:#62615b}
-.wide{grid-column:1/-1;border-top:var(--rule);padding-top:40px}
+.wide{grid-column:1/-1}
 .wide .project{gap:4%;justify-content:start}
 .wide h3{margin-top:0}.wide .project>div+div{flex:1}
 .nodes{padding:4% 5%;background:#ffbc52;border-radius:20px;font:600 clamp(26px,3vw,42px) Geist,monospace;letter-spacing:-.085em}
@@ -47,8 +35,7 @@ footer{padding:32px 0}
  .intro,.place,h1,.photo{animation:enter .75s ease-out backwards}
  .photo{animation-delay:.12s}
  @keyframes enter{from{opacity:0;translate:0 18px}}
- .strip,.terminal,h3 span,.pill,.links a,.down span{transition:all .4s cubic-bezier(.2,.75,.25,1)}
- .project:hover .strip,.project:hover .terminal{transform:rotate(0) translateY(-6%)}
+ h3 span,.pill,.links a,.down span{transition:all .4s cubic-bezier(.2,.75,.25,1)}
  .project:hover h3 span{transform:translate(3px,-3px)}
 
 }
@@ -123,7 +110,7 @@ h1 span,h2 span,.asterisk{color:var(--blue)}
  .intro{width:28%;bottom:6%}
  .photo{width:46%}
  .down{padding:.85em 1.3em}
- .grid,#about{grid-template-columns:1fr;gap:32px}.desk strong{font-size:8vw}.terminal{font-size:3.5vw}
+ .grid,#about{grid-template-columns:1fr;gap:32px}
  #about{margin-top:42px;padding:42px 0}
  #maskman{grid-template-columns:1fr;padding:7%;gap:10px}.maskArt{width:100%;margin:0 auto 20px;grid-row:1}
 }
@@ -143,7 +130,7 @@ h1 span,h2 span,.asterisk{color:var(--blue)}
  .place{top:auto;bottom:59vw;left:0;right:auto;text-align:left;font-size:12px;gap:3px}
  .place i{width:6px;height:6px;margin:0 5px 1px 0}.place time{font-size:10px}
  .sectionHead{padding:0 0 26px}.sectionHead h2{font-size:9vw}
- .cover{border-radius:18px}.wide .project{display:block}.nodes{text-align:center;padding:12%;margin-bottom:16px}
+ .wide .project{display:block}.nodes{text-align:center;padding:12%;margin-bottom:16px}
  .links a{font-size:13px;padding:11px 13px}
  #maskman .meta{font-size:10px}#maskman h2{margin:12px 0}
  .chapter{padding:2em 0;font-size:10px}
