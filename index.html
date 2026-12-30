@@ -17,6 +17,8 @@ addEventListener('hashchange',legacyRoute)
 <link rel="stylesheet" href="portfolio.css?v=8">
 <link rel="stylesheet" href="play.css?v=2">
 <script defer src="play.js?v=2"></script>
+<link rel="stylesheet" href="gallery.css">
+<script defer src="gallery.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#maskman">Skip to featured work</a>
@@ -26,9 +28,9 @@ addEventListener('hashchange',legacyRoute)
 <a class="github" href="https://github.com/karthikugge">GitHub <span>↗</span></a>
 </header>
 <main>
-<section class="hero" aria-labelledby="name">
+<div class="runway"><section class="hero" aria-labelledby="name">
 <canvas id="bits" aria-hidden="true"></canvas>
-<h1 id="name">Karthik Ugge<span>.</span></h1>
+<div class="greeting"><div class="eyebrow">Engineering student</div><h1 id="name">Karthik<br> Ugge<span>.</span></h1></div>
 <div class="photo">
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
 <clipPath id="silhouette" clipPathUnits="objectBoundingBox">
@@ -36,24 +38,34 @@ addEventListener('hashchange',legacyRoute)
 </clipPath></defs></svg>
 <img src="portrait.png" width="421" height="422" fetchpriority="high" alt="Karthik Ugge smiling, wearing clear glasses and a striped shirt">
 </div>
+<canvas id="mosaic" aria-hidden="true"></canvas>
+<svg class="signature" viewBox="0 0 390 125" aria-hidden="true">
+<path pathLength="1" d="M5 66C52 34 107 9 95 23S33 90 45 101C57 109 95 25 136 13C157 7 114 41 46 67C51 54 119 108 166 102M122 61C114 51 85 79 97 81Q102 82 121 62Q110 87 131 64L138 56Q124 85 146 61C153 52 150 72 164 57Q190 16 182 32C159 73 145 104 186 58Q213 15 207 29L172 81Q205 42 195 66T217 55Q203 83 228 59L255 22L213 80Q268 29 228 67L250 78M131 50Q189 40 240 44M218 42l2 -3M261 42C309 -17 246 89 268 81Q284 78 318 30Q286 84 314 68M337 52Q329 40 310 67Q307 81 339 51C318 128 279 114 311 91L361 54Q352 42 340 69Q341 80 364 52Q344 120 321 110C307 103 387 48 377 53Q365 57 369 70L387 61M106 118Q232 77 381 83"/>
+</svg>
 <div class="intro">
-<svg class="asterisk" aria-hidden="true" viewBox="0 0 48 48"><path d="M24 1v46M1 24h46M8 8l32 32M8 40 40 8" stroke="currentColor" stroke-width="8"/></svg>
-<p>I’m an engineering student who builds for the web and wants to learn cinematography.</p>
+<p>I build for the web. Next, I want to learn how to tell stories through cinematography.</p>
 <a class="down" href="#maskman">Explore my work <span>↓</span></a>
 </div>
-<a class="seal" href="#about" aria-label="More about me">
-<svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1 -88 0"/></defs>
-<text><textPath href="#ring" textLength="275">MORE ABOUT ME ✦ MORE ABOUT ME ✦ </textPath></text></svg>
-<svg viewBox="0 0 64 64" class="smile" aria-hidden="true"><g fill="currentColor"><ellipse cx="22" cy="21" rx="4" ry="9"/><ellipse cx="42" cy="21" rx="4" ry="9"/></g><path d="M9 35Q30 72 55 35" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
-</a>
+<div class="gallery-heading"><span>01 — 04</span><h2>Work &amp; interests</h2></div>
+<div class="deck" hidden>
+<button data-entry="maskman" aria-label="View MaskMan project"><span class="poster mask"><img src="maskman/logo.png" alt=""><strong>MaskMan</strong></span><span class="legend">MaskMan ↗</span></button>
+<button data-entry="algorithms" aria-label="View Java practice"><span class="poster java"><span aria-hidden="true">[ ]</span><strong>Java</strong></span><span class="legend">Algorithms ↗</span></button>
+<button data-entry="cinematography-goal" aria-label="View cinematography goal"><span class="poster lens"><span></span><strong>Cinema</strong></span><span class="legend">Cinematography ↗</span></button>
+<button data-entry="database" aria-label="View database skills"><span class="poster sql"><span></span><strong>SQL</strong></span><span class="legend">Databases ↗</span></button>
+</div>
 <div class="mixer" hidden>
 <div role="group" aria-label="Portfolio view" class="modes">
 <button aria-pressed="true" data-view="portrait"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Portrait</button>
 <button aria-pressed="false" data-view="code"><svg viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>Code</button>
 </div>
 </div>
+<a class="scrollcue" href="#collection">↓ &nbsp; Scroll to explore</a>
 <div class="place"><span><i></i>Hyderabad, India</span><time id="clock">IST</time></div>
-</section>
+</section><div id="collection"></div></div>
+<dialog id="piece" aria-labelledby="piece-title">
+<button class="dismiss" aria-label="Close preview">×</button>
+<div class="print"></div><div class="info"><div class="meta"></div><h2 id="piece-title"></h2><p></p><a></a></div>
+</dialog>
 <div class="chapter"><span>01 / Featured work</span><span>Web development</span></div>
 <section id="maskman" aria-labelledby="maskTitle">
 <div><div class="meta">AI search &amp; price tracking</div>
@@ -71,7 +83,7 @@ addEventListener('hashchange',legacyRoute)
 <h3>Skills I’m building</h3>
 <details open><summary>Web development</summary><p>I’m using HTML, CSS and JavaScript to build responsive layouts, interactive project previews and small browser experiments.</p></details>
 <details><summary>Java &amp; data structures</summary><p>I’m practicing arrays, linked lists and sorting in Java. Try the insertion sort exercise below to see how the numbers move.</p></details>
-<details><summary>SQL &amp; databases</summary><p>I’m learning how to query product records, spot duplicate links and organize a catalog in PostgreSQL.</p></details>
+<details id="database"><summary>SQL &amp; databases</summary><p>I’m learning how to query product records, spot duplicate links and organize a catalog in PostgreSQL.</p></details>
 </article>
 <article class="profile interests">
 <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M5 18V6h13m20 0h13v12M5 38v12h13m20 0h13V38"/><circle cx="28" cy="28" r="13"/><path d="m25 23 8 5-8 5z"/></svg>
