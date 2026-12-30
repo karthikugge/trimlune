@@ -1,0 +1,28 @@
+#repo{display:block;color:#bfc0cc;font:12px Geist,monospace;margin:18px 0}
+#contact{border-top:var(--rule);padding-bottom:6vw;display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:start}
+#contact h3{margin:38px 0 14px;font-size:24px}
+#contact p,#entries,#contact small,.admin p,.admin small{color:#bcbcc7}
+#destination{margin-top:18px}
+#note,.admin form,.admin article,#entries blockquote{padding:clamp(18px,3vw,34px);background:#19191f;border:1px solid #ffffff20;border-radius:22px;display:grid;gap:16px;margin:20px 0}
+#note{margin-top:36px}
+#note label,.admin label{display:grid;gap:8px;font-size:14px}
+#note :is(input:not([type=radio],[type=checkbox]),textarea),.admin input{font:inherit;color:white;background:#101014;border:1px solid #ffffff32;border-radius:12px;padding:13px;min-width:0;width:100%;box-sizing:border-box}
+#note textarea{resize:vertical}
+.choice,.admin .actions{display:flex;gap:12px;flex-wrap:wrap}
+#note .choice label,#note #consent{display:flex;align-items:center;cursor:pointer}
+#note input{accent-color:#ad9bff}
+#note button,.admin button{justify-self:start;background:#cec5ff;color:#16151b;font:600 14px Inter,Arial,sans-serif;padding:13px 19px;border:none;border-radius:24px;cursor:pointer}
+#note button:hover,.admin button:hover{background:white}
+#note [role=status]:empty{display:none}
+#entries b{color:#f7f7fa}
+#entries{max-height:390px;overflow:auto}
+#entries blockquote,.admin article{white-space:pre-wrap;overflow-wrap:anywhere}
+.admin{margin:50px auto;max-width:760px;padding:0 20px;background:#0a0a0c;color:white;font:16px/1.55 system-ui}
+.admin [hidden]{display:none}
+.admin h1{letter-spacing:-.055em;font-size:44px}
+.admin article p{margin:0;color:white}
+.admin .actions{align-items:center}
+.admin button:disabled,#note button:disabled{opacity:.55;cursor:wait}
+@media(max-width:850px){#contact{grid-template-columns:1fr;gap:10px}#note{margin-top:0}}
+
+#writeNote{display:inline-block;border-bottom:1px solid currentColor;color:#c7beff;padding:5px 0}

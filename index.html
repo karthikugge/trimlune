@@ -19,6 +19,9 @@ addEventListener('hashchange',legacyRoute)
 <script defer src="play.js?v=2"></script>
 <link rel="stylesheet" href="gallery.css">
 <script defer src="gallery.js"></script>
+<link rel="stylesheet" href="connect.css">
+<meta name="portfolio-api" content="">
+<script defer src="connect.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#maskman">Skip to featured work</a>
@@ -71,7 +74,7 @@ addEventListener('hashchange',legacyRoute)
 <div><div class="meta">AI search &amp; price tracking</div>
 <h2 id="maskTitle"><a href="https://karthikugge.github.io/maskman/">MaskMan</a></h2>
 <p>I built MaskMan to find electronics by budget and compare prices across boAt, Noise and Portronics.</p>
-<div class="links"><a href="https://karthikugge.github.io/maskman/">Open MaskMan ↗</a><a href="maskman/index.html">Live price tracker ↗</a><a href="https://github.com/karthikugge/maskman">Source code ↗</a></div></div>
+<small id="repo" hidden></small><div class="links"><a href="https://karthikugge.github.io/maskman/">Open MaskMan ↗</a><a href="maskman/index.html">Live price tracker ↗</a><a href="https://github.com/karthikugge/maskman">Source code ↗</a></div></div>
 <a class="maskArt" href="https://karthikugge.github.io/maskman/" aria-label="Launch MaskMan storefront"><div class="screen" aria-hidden="true"><div class="browserbar"><b>● ● ●</b>MaskMan <span>♡ Saved</span></div><div class="demo"><strong>Find your<br>best <em>deal.</em></strong><img src="maskman/logo.png" alt=""></div><div class="searchbar">Wireless earphones under ₹2000 <b>✦ AI search</b></div></div></a>
 </section>
 <section id="learning" aria-labelledby="skillsTitle">
@@ -108,6 +111,7 @@ addEventListener('hashchange',legacyRoute)
 <div><div class="chapter">03 / About</div><h2>Behind the screen<span>.</span></h2></div>
 <div><p>I’m Karthik, an electronics and communication engineering student at Sreenidhi Institute of Science and Technology in Hyderabad.</p>
 <p>What draws me to cinematography is how the same room can feel welcoming or lonely depending on the light and where you put the camera. My goal is to write, shoot and edit a short film.</p>
+<a href="#contact" id="writeNote" hidden>Leave a note ↓</a>
 <div class="socials" id="connect" role="group" aria-label="Social profiles">
 <a href="https://www.instagram.com/uggekarthik0/" target="_blank" rel="noopener noreferrer">
 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="18" cy="6" r=".6"/></svg>
@@ -123,8 +127,22 @@ addEventListener('hashchange',legacyRoute)
 <span>X<small>@KARTHIK_UGGE</small></span></a>
 </div></div>
 </section>
+<section id="contact" hidden aria-labelledby="contactTitle">
+<div><div class="chapter">04 / Connect</div><h2 id="contactTitle">Leave a note<span>.</span></h2>
+<p id="destination"></p>
+<h3>Guestbook</h3><div id="entries" aria-live="polite"></div></div>
+<form id="note">
+<div class="choice"><label><input type="radio" name="kind" value="private" checked>Private message</label><label><input type="radio" name="kind" value="guest">Guestbook</label></div>
+<label>Your name<input name="name" autocomplete="name" maxlength="60" required></label>
+<label id="reply">Reply email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+<label>Message<textarea name="body" rows="5" maxlength="2000" required></textarea></label>
+<label hidden><input name="website" autocomplete="off" tabindex="-1"></label>
+<label id="consent" hidden><input type="checkbox" name="consent"> Publish my name and note after review.</label>
+<small id="notice"></small>
+<button type="submit">Send message ↗</button><p role="status"></p>
+</form></section>
 </main>
-<footer><b>Karthik Ugge</b><a href="#top">Back to top ↑</a></footer>
+<footer><b>Karthik Ugge</b><a href="#contact" id="sayHi" hidden>Leave a note ↗</a><a href="#top">Back to top ↑</a></footer>
 <script>
 const clock=document.getElementById('clock')
 const ist=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',second:'2-digit'})

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Portfolio inbox · Karthik Ugge</title>
+<link rel="stylesheet" href="connect.css"><script defer src="inbox.js"></script></head>
+<body class="admin"><main>
+<small>KU　 /　 OWNER ONLY</small><h1>Portfolio inbox</h1>
+<p id="state" role="status"></p>
+<form id="unlock" method="post">
+<label>Inbox key<input type="password" id="key" autocomplete="off" required></label>
+<small>Use the key saved in your home folder under .karthik-portfolio/inbox-key.txt. Keep it private.</small>
+<button>Open inbox</button></form>
+<section hidden id="desk">
+<div class="actions"><button id="reload">Refresh</button><button id="lock">Lock inbox</button></div>
+<p>Only approved guestbook notes appear on the portfolio. Private messages and unpublished notes expire after 90 days.</p>
+<div id="list"></div><button id="more">Load older</button></section>
+</main></body></html>
