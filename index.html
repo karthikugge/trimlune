@@ -23,12 +23,14 @@ addEventListener('hashchange',legacyRoute)
 <meta name="portfolio-api" content="https://lwkbmgzsgvfphtbdgsny.supabase.co/functions/v1/portfolio-contact">
 <meta name="portfolio-public-key" content="sb_publishable_-2mglCW7pcMxY-7mUzaR6Q_Az3Hf-JV">
 <script defer src="connect.js?v=2"></script>
+<link rel="stylesheet" href="motion-plus.css">
+<script defer src="motion-plus.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#maskman">Skip to featured work</a>
 <header>
 <a class="monogram" href="#top" aria-label="Karthik Ugge home"><img width="52" height="34" src="ku.svg" alt=""><span></span></a>
-<nav aria-label="Portfolio"><a href="#maskman">Work</a><a href="#skills">Skills</a><a href="#about">About</a></nav>
+<nav aria-label="Portfolio"><a href="#maskman">Work</a><a href="#skills">Skills</a><a href="#resume">Résumé</a><a href="#about">About</a></nav>
 <a class="github" href="https://github.com/karthikugge">GitHub <span>↗</span></a>
 </header>
 <main>
@@ -108,6 +110,18 @@ addEventListener('hashchange',legacyRoute)
 </article>
 </div>
 </section>
+<section id="resume" aria-labelledby="resumeTitle">
+<div class="chapter">Portfolio / Résumé</div>
+<div class="resume-grid">
+<div><h2 id="resumeTitle">Résumé<span>.</span></h2><p>A concise overview of my education, project work and developing skills.</p>
+<div class="resume-actions"><a href="resume.html">View profile summary ↗</a><button id="printResume" hidden>Print summary ↓</button></div>
+</div>
+<a class="resume-sheet" href="resume.html" aria-label="Read Karthik Ugge profile summary">
+<div class="sheet-head"><b>KU<span>.</span></b><small>Profile summary</small></div>
+<strong>Karthik Ugge</strong><span>Engineering student</span>
+<div class="sheet-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="sheet-foot">Education / Projects / Skills <b>↗</b></div>
+</a></div></section>
 <section id="about">
 <div><div class="chapter">03 / About</div><h2>Behind the screen<span>.</span></h2></div>
 <div><p>I’m Karthik, an electronics and communication engineering student at Sreenidhi Institute of Science and Technology in Hyderabad.</p>
