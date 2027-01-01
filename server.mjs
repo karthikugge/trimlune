@@ -6,7 +6,7 @@ import {homedir} from 'node:os'
 import {join} from 'node:path'
 import {pathToFileURL} from 'node:url'
 
-const files=new Set(('resume.html motion-plus.css motion-plus.js index.html portfolio.css play.css play.js gallery.js gallery.css connect.css connect.js portrait.png ku.svg inbox.html inbox.js fonts/GeistMono-latin.woff2 fonts/InterVariable.woff2 maskman/index.html maskman/shop.js maskman/feeds.js maskman/links.js maskman/ai.js maskman/logo.png maskman/shop.css maskman/prices.json').split(' '))
+const files=new Set(('business.html it.html cinematography.html profiles.css profiles.js resume.html motion-plus.css motion-plus.js index.html portfolio.css play.css play.js gallery.js gallery.css connect.css connect.js portrait.png ku.svg inbox.html inbox.js fonts/GeistMono-latin.woff2 fonts/InterVariable.woff2 maskman/index.html maskman/shop.js maskman/feeds.js maskman/links.js maskman/ai.js maskman/logo.png maskman/shop.css maskman/prices.json').split(' '))
 const types={css:'text/css',html:'text/html',js:'text/javascript',svg:'image/svg+xml',png:'image/png',json:'application/json',woff2:'font/woff2'}
 const day=86400000
 export function createPortfolio(folder,origin){

@@ -25,12 +25,13 @@ addEventListener('hashchange',legacyRoute)
 <script defer src="connect.js?v=2"></script>
 <link rel="stylesheet" href="motion-plus.css">
 <script defer src="motion-plus.js"></script>
+<link rel="stylesheet" href="profiles.css"><script defer src="profiles.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#maskman">Skip to featured work</a>
 <header>
 <a class="monogram" href="#top" aria-label="Karthik Ugge home"><img width="52" height="34" src="ku.svg" alt=""><span></span></a>
-<nav aria-label="Portfolio"><a href="#maskman">Work</a><a href="#skills">Skills</a><a href="#resume">Résumé</a><a href="#about">About</a></nav>
+<nav aria-label="Portfolio"><a href="#profiles">Profiles</a><a href="#maskman">Work</a><a href="#skills">Skills</a><a href="#resume">Résumé</a><a href="#about">About</a></nav>
 <a class="github" href="https://github.com/karthikugge">GitHub <span>↗</span></a>
 </header>
 <main>
@@ -72,6 +73,13 @@ addEventListener('hashchange',legacyRoute)
 <button class="dismiss" aria-label="Close preview">×</button>
 <div class="print"></div><div class="info"><div class="meta"></div><h2 id="piece-title"></h2><p></p><a></a></div>
 </dialog>
+<section id="profiles" class="profile-picker" aria-labelledby="profileTitle">
+<div class="chapter">Explore profiles</div><h2 id="profileTitle">Three perspectives<span>.</span></h2>
+<div class="profile-links">
+<a href="business.html"><small>01 / Strategy</small><strong>Business ↗</strong><span>Product ideas &amp; commerce</span></a>
+<a href="it.html"><small>02 / Engineering</small><strong>IT ↗</strong><span>Web development &amp; Java</span></a>
+<a href="cinematography.html"><small>03 / Creative</small><strong>Cinematography ↗</strong><span>Visual storytelling goals</span></a>
+</div></section>
 <div class="chapter"><span>01 / Featured work</span><span>Web development</span></div>
 <section id="maskman" aria-labelledby="maskTitle">
 <div><div class="meta">AI search &amp; price tracking</div>
