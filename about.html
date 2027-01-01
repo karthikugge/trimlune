@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karthik Ugge — Creative portfolio</title>
+<meta name="description" content="Karthik Ugge’s engineering portfolio, featuring MaskMan, Java practice and a goal to learn cinematography.">
+<script>
+function legacyRoute(){
+ if(location.hash==='#work')location.replace('#maskman')
+}
+legacyRoute()
+addEventListener('hashchange',legacyRoute)
+</script>
+<link rel="preload" href="fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="ku.svg">
+<link rel="stylesheet" href="portfolio.css?v=8">
+<link rel="stylesheet" href="play.css?v=2">
+<script defer src="play.js?v=2"></script>
+<link rel="stylesheet" href="gallery.css">
+<script defer src="gallery.js"></script>
+<link rel="stylesheet" href="connect.css">
+<meta name="portfolio-api" content="https://lwkbmgzsgvfphtbdgsny.supabase.co/functions/v1/portfolio-contact">
+<meta name="portfolio-public-key" content="sb_publishable_-2mglCW7pcMxY-7mUzaR6Q_Az3Hf-JV">
+<script defer src="connect.js?v=3"></script>
+<link rel="stylesheet" href="motion-plus.css">
+<script defer src="motion-plus.js"></script>
+<link rel="stylesheet" href="profiles.css"><script defer src="profiles.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#maskman">Skip to featured work</a>
+<header>
+<a class="monogram" href="index.html" aria-label="Karthik Ugge home"><img width="52" height="34" src="ku.svg" alt=""><span></span></a>
+<nav aria-label="Portfolio"><a href="index.html">Profiles</a><a href="#maskman">Work</a><a href="#skills">Skills</a><a href="#resume">Résumé</a><a href="#about">About</a></nav>
+<a class="github" href="https://github.com/karthikugge">GitHub <span>↗</span></a>
+</header>
+<main>
+<div class="runway"><section class="hero" aria-labelledby="name">
+<canvas id="bits" aria-hidden="true"></canvas>
+<div class="greeting"><div class="eyebrow">Engineering student</div><h1 id="name">Karthik<br> Ugge<span>.</span></h1></div>
+<div class="photo">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<clipPath id="silhouette" clipPathUnits="objectBoundingBox">
+<path transform="scale(.0023753 .00236966)" d="M0 406Q13 379 26 376Q48 355 89 344L129 329Q136 329 154 293L151 248L138 218Q123 206 117 161L115 140L117 134L113 124L112 116L110 111L113 112L112 104L116 101Q123 75 150 66L142 67L167 54L191 47L180 46L221 44L239 50L244 49L270 62Q304 71 309 98L304 116L298 118L296 133L300 148Q327 149 327 167L322 192L303 194Q302 211 296 226L286 261Q286 276 272 280L295 319Q298 323 382 345Q400 351 421 365V423H0Z"/>
+</clipPath></defs></svg>
+<img src="portrait.png" width="421" height="422" fetchpriority="high" alt="Karthik Ugge smiling, wearing clear glasses and a striped shirt">
+</div>
+<canvas id="mosaic" aria-hidden="true"></canvas>
+<svg class="signature" viewBox="0 0 390 125" aria-hidden="true">
+<path pathLength="1" d="M5 66C52 34 107 9 95 23S33 90 45 101C57 109 95 25 136 13C157 7 114 41 46 67C51 54 119 108 166 102M122 61C114 51 85 79 97 81Q102 82 121 62Q110 87 131 64L138 56Q124 85 146 61C153 52 150 72 164 57Q190 16 182 32C159 73 145 104 186 58Q213 15 207 29L172 81Q205 42 195 66T217 55Q203 83 228 59L255 22L213 80Q268 29 228 67L250 78M131 50Q189 40 240 44M218 42l2 -3M261 42C309 -17 246 89 268 81Q284 78 318 30Q286 84 314 68M337 52Q329 40 310 67Q307 81 339 51C318 128 279 114 311 91L361 54Q352 42 340 69Q341 80 364 52Q344 120 321 110C307 103 387 48 377 53Q365 57 369 70L387 61M106 118Q232 77 381 83"/>
+</svg>
+<div class="intro">
+<p>I build for the web. Next, I want to learn how to tell stories through cinematography.</p>
+<a class="down" href="#maskman">Explore my work <span>↓</span></a>
+</div>
+<div class="gallery-heading"><span>01 — 04</span><h2>Work &amp; interests</h2></div>
+<div class="deck" hidden>
+<button data-entry="maskman" aria-label="View MaskMan project"><span class="poster mask"><img src="maskman/logo.png" alt=""><strong>MaskMan</strong></span><span class="legend">MaskMan ↗</span></button>
+<button data-entry="algorithms" aria-label="View Java practice"><span class="poster java"><span aria-hidden="true">[ ]</span><strong>Java</strong></span><span class="legend">Algorithms ↗</span></button>
+<button data-entry="cinematography-goal" aria-label="View cinematography goal"><span class="poster lens"><span></span><strong>Cinema</strong></span><span class="legend">Cinematography ↗</span></button>
+<button data-entry="database" aria-label="View database skills"><span class="poster sql"><span></span><strong>SQL</strong></span><span class="legend">Databases ↗</span></button>
+</div>
+<div class="mixer" hidden>
+<div role="group" aria-label="Portfolio view" class="modes">
+<button aria-pressed="true" data-view="portrait"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Portrait</button>
+<button aria-pressed="false" data-view="code"><svg viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>Code</button>
+</div>
+</div>
+<a class="scrollcue" href="#collection">↓ &nbsp; Scroll to explore</a>
+<div class="place"><span><i></i>Hyderabad, India</span><time id="clock">IST</time></div>
+</section><div id="collection"></div></div>
+<dialog id="piece" aria-labelledby="piece-title">
+<button class="dismiss" aria-label="Close preview">×</button>
+<div class="print"></div><div class="info"><div class="meta"></div><h2 id="piece-title"></h2><p></p><a></a></div>
+</dialog>
+<section id="profiles" class="profile-picker" aria-labelledby="profileTitle">
+<div class="chapter">Explore profiles</div><h2 id="profileTitle">Three perspectives<span>.</span></h2>
+<div class="profile-links">
+<a href="business.html"><small>01 / Strategy</small><strong>Business ↗</strong><span>Product ideas &amp; commerce</span></a>
+<a href="it.html"><small>02 / Engineering</small><strong>IT ↗</strong><span>Web development &amp; Java</span></a>
+<a href="cinematography.html"><small>03 / Creative</small><strong>Cinematography ↗</strong><span>Visual storytelling goals</span></a>
+</div></section>
+<div class="chapter"><span>01 / Featured work</span><span>Web development</span></div>
+<section id="maskman" aria-labelledby="maskTitle">
+<div><div class="meta">AI search &amp; price tracking</div>
+<h2 id="maskTitle"><a href="https://karthikugge.github.io/maskman/">MaskMan</a></h2>
+<p>I built MaskMan to find electronics by budget and compare prices across boAt, Noise and Portronics.</p>
+<small id="repo" hidden></small><div class="links"><a href="https://karthikugge.github.io/maskman/">Open MaskMan ↗</a><a href="maskman/index.html">Live price tracker ↗</a><a href="https://github.com/karthikugge/maskman">Source code ↗</a></div></div>
+<a class="maskArt" href="https://karthikugge.github.io/maskman/" aria-label="Launch MaskMan storefront"><div class="screen" aria-hidden="true"><div class="browserbar"><b>● ● ●</b>MaskMan <span>♡ Saved</span></div><div class="demo"><strong>Find your<br>best <em>deal.</em></strong><img src="maskman/logo.png" alt=""></div><div class="searchbar">Wireless earphones under ₹2000 <b>✦ AI search</b></div></div></a>
+</section>
+<section id="learning" aria-labelledby="skillsTitle">
+<div class="chapter" id="skills">02 / Profile</div>
+<div class="sectionHead"><h2 id="skillsTitle">Skills &amp; interests<span>.</span></h2></div>
+<div class="grid">
+<article class="profile">
+<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M17 15 4 28l13 13M39 15l13 13-13 13M33 6 23 50"/></svg>
+<h3>Skills I’m building</h3>
+<details open><summary>Web development</summary><p>I’m using HTML, CSS and JavaScript to build responsive layouts, interactive project previews and small browser experiments.</p></details>
+<details><summary>Java &amp; data structures</summary><p>I’m practicing arrays, linked lists and sorting in Java. Try the insertion sort exercise below to see how the numbers move.</p></details>
+<details id="database"><summary>SQL &amp; databases</summary><p>I’m learning how to query product records, spot duplicate links and organize a catalog in PostgreSQL.</p></details>
+</article>
+<article class="profile interests">
+<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M5 18V6h13m20 0h13v12M5 38v12h13m20 0h13V38"/><circle cx="28" cy="28" r="13"/><path d="m25 23 8 5-8 5z"/></svg>
+<h3>What interests me</h3>
+<details open id="cinematography-goal"><summary>Cinematography</summary><p>I want to learn how to compose a shot, shape light, choose a lens and decide when to move the camera.</p></details>
+<details><summary>Editing &amp; colour grading</summary><p>I want to learn how to cut a scene in Premiere Pro and match the colours between shots.</p></details>
+<details><summary>Story writing</summary><p>I like starting with an ordinary moment and asking what could change it. My goal is to write scenes I can film myself.</p></details>
+<details><summary>Electronics &amp; AI search</summary><p>With MaskMan, I’m exploring how people can find electronics by describing what they need and what they can spend.</p></details>
+</article>
+<article class="wide" id="algorithms">
+<a class="project" href="https://github.com/karthikugge/DSA">
+<div class="nodes" aria-hidden="true">1 → 4 → 2</div>
+<div><h3>Java algorithms <span>↗</span></h3><p>I want to learn how to spot cycles in linked lists, compare sorting algorithms and solve two-sum problems.</p></div></a>
+<div class="sorter" hidden>
+<div><b>Try insertion sort</b><p aria-live="polite">Step through the list to put the numbers in order.</p></div>
+<div class="numbers" aria-label="List to sort"></div>
+<button class="advance">Step forward →</button><button class="reset">Shuffle</button></div>
+</article>
+</div>
+</section>
+<section id="resume" aria-labelledby="resumeTitle">
+<div class="chapter">Portfolio / Résumé</div>
+<div class="resume-grid">
+<div><h2 id="resumeTitle">Résumé<span>.</span></h2><p>A concise overview of my education, project work and developing skills.</p>
+<div class="resume-actions"><a href="resume.html">View profile summary ↗</a><button id="printResume" hidden>Print summary ↓</button></div>
+</div>
+<a class="resume-sheet" href="resume.html" aria-label="Read Karthik Ugge profile summary">
+<div class="sheet-head"><b>KU<span>.</span></b><small>Profile summary</small></div>
+<strong>Karthik Ugge</strong><span>Engineering student</span>
+<div class="sheet-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="sheet-foot">Education / Projects / Skills <b>↗</b></div>
+</a></div></section>
+<section id="about">
+<div><div class="chapter">03 / About</div><h2>Behind the screen<span>.</span></h2></div>
+<div><p>I’m Karthik, an electronics and communication engineering student at Sreenidhi Institute of Science and Technology in Hyderabad.</p>
+<p>What draws me to cinematography is how the same room can feel welcoming or lonely depending on the light and where you put the camera. My goal is to write, shoot and edit a short film.</p>
+<a href="#contact" id="writeNote" hidden>Leave a note ↓</a>
+<div class="socials" id="connect" role="group" aria-label="Social profiles">
+<a href="https://www.instagram.com/uggekarthik0/" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="18" cy="6" r=".6"/></svg>
+<span>Instagram<small>@uggekarthik0</small></span></a>
+<a href="https://github.com/karthikugge" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .6a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.72 1.26 3.39.96.1-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.19-3.12-.12-.3-.51-1.48.12-3.08 0 0 .97-.31 3.19 1.19a11.1 11.1 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.63 1.6.24 2.78.12 3.08a4.5 4.5 0 0 1 1.19 3.12c0 4.46-2.72 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .6Z"/></svg>
+<span>GitHub<small>@karthikugge</small></span></a>
+<a href="https://leetcode.com/u/karthikugge/" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2 4 12q-2 2.5 0 5l4 4q3 2.8 6.5 0l2-2M8 8q3-3 6.5 0l2 2M10 14.5h11"/></svg>
+<span>LeetCode<small>karthikugge</small></span></a>
+<a href="https://x.com/KARTHIK_UGGE" target="_blank" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h5l13 18h-5zM20 3l-6.8 7.2M10.6 13.2 3 21"/></svg>
+<span>X<small>@KARTHIK_UGGE</small></span></a>
+</div></div>
+</section>
+<section id="contact" hidden aria-labelledby="contactTitle">
+<div><div class="chapter">04 / Connect</div><h2 id="contactTitle">Leave a note<span>.</span></h2>
+<p id="destination"></p>
+<h3>Guestbook</h3><div id="entries" aria-live="polite"></div></div>
+<form id="note">
+<div class="choice"><label><input type="radio" name="kind" value="private" checked>Private message</label><label><input type="radio" name="kind" value="guest">Guestbook</label></div>
+<label>Your name<input name="name" autocomplete="name" maxlength="60" required></label>
+<label id="reply">Reply email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+<label>Message<textarea name="body" rows="5" maxlength="2000" required></textarea></label>
+<label hidden><input name="website" autocomplete="off" tabindex="-1"></label>
+<label id="consent" hidden><input type="checkbox" name="consent"> Publish my name and note after review.</label>
+<small id="notice"></small>
+<button type="submit">Send message ↗</button><p role="status"></p>
+</form></section>
+</main>
+<footer><b>Karthik Ugge</b><a href="#contact" id="sayHi" hidden>Leave a note ↗</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const clock=document.getElementById('clock')
+const ist=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',second:'2-digit'})
+function tick(){clock.textContent=ist.format(new Date())+' IST'}
+tick();setInterval(tick,1000)
+</script>
+</body>
+</html>

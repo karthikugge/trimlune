@@ -6,8 +6,8 @@ import {homedir} from 'node:os'
 import {join} from 'node:path'
 import {pathToFileURL} from 'node:url'
 
-const files=new Set(('business.html it.html cinematography.html profiles.css profiles.js resume.html motion-plus.css motion-plus.js index.html portfolio.css play.css play.js gallery.js gallery.css connect.css connect.js portrait.png ku.svg inbox.html inbox.js fonts/GeistMono-latin.woff2 fonts/InterVariable.woff2 maskman/index.html maskman/shop.js maskman/feeds.js maskman/links.js maskman/ai.js maskman/logo.png maskman/shop.css maskman/prices.json').split(' '))
-const types={css:'text/css',html:'text/html',js:'text/javascript',svg:'image/svg+xml',png:'image/png',json:'application/json',woff2:'font/woff2'}
+const files=new Set(('about.html doors.css doors.js story-scenes/day-21.jpg story-scenes/day-18.jpg story-scenes/day-27.jpg business.html it.html cinematography.html profiles.css profiles.js resume.html motion-plus.css motion-plus.js index.html portfolio.css play.css play.js gallery.js gallery.css connect.css connect.js portrait.png ku.svg inbox.html inbox.js fonts/GeistMono-latin.woff2 fonts/InterVariable.woff2 maskman/index.html maskman/shop.js maskman/feeds.js maskman/links.js maskman/ai.js maskman/logo.png maskman/shop.css maskman/prices.json').split(' '))
+const types={jpg:'image/jpeg',css:'text/css',html:'text/html',js:'text/javascript',svg:'image/svg+xml',png:'image/png',json:'application/json',woff2:'font/woff2'}
 const day=86400000
 export function createPortfolio(folder,origin){
  mkdirSync(folder,{recursive:true,mode:0o700})
@@ -51,7 +51,7 @@ export function createPortfolio(folder,origin){
     if(req.method!=='GET'||!files.has(file))return error(404,'Not found')
     if(file==='inbox.html')res.setHeader('Content-Security-Policy',"default-src 'self'; style-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
     let data=readFileSync(new URL(file,import.meta.url))
-    if(file==='index.html' && (data.includes('name="portfolio-api" content=""')||process.env.PORTFOLIO_LOCAL_ONLY==='1'))data=data.toString().replace('<body id="top">','<body id="top" data-backend>')
+    if(file==='about.html' && (data.includes('name="portfolio-api" content=""')||process.env.PORTFOLIO_LOCAL_ONLY==='1'))data=data.toString().replace('<body id="top">','<body id="top" data-backend>')
     res.setHeader('Content-Type',types[file.split('.').pop()])
     res.end(data);return
    }
