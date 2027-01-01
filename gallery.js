@@ -3,6 +3,9 @@
  const runway=$('.runway'),hero=$('.hero'),pic=$('.photo img'),stage=$('#mosaic'),ctx=stage.getContext('2d')
  const cards=[...document.querySelectorAll('.deck button')],dialog=$('#piece')
  const reduce=matchMedia('(prefers-reduced-motion:reduce)')
+ const home=$('.replay')
+ let start=-Infinity
+ if(!home){
  const entries=[
   ['Featured project','MaskMan','#maskman p','Open MaskMan ↗',$('#maskTitle a').href],
   ['Java practice','Algorithms','#algorithms .project p','Try insertion sort ↓','#algorithms'],
@@ -30,6 +33,7 @@
   const r=dialog.getBoundingClientRect()
   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()
  }}
+ }
  const texture=document.createElement('canvas')
  texture.width=842;texture.height=844
  const paint=texture.getContext('2d')
@@ -55,14 +59,15 @@
   }
   tiles.sort((a,b)=>a.z-b.z)
   loaded=true
-  $('.deck').hidden=false
+  if(home)start=performance.now()
+  else $('.deck').hidden=false
   document.body.classList.add('ready')
   measure()
  }
  function measure(){
   if(!loaded)return
   const box=stage.getBoundingClientRect(),photo=$('.photo').getBoundingClientRect()
-  w=box.width;h=box.height;size=photo.width;cx=photo.left+size/2;cy=photo.top-box.top+size/2
+  w=box.width;h=box.height;size=photo.width;cx=photo.left-box.left+size/2;cy=photo.top-box.top+size/2
   small=w<=750&&h>=w
   const scale=Math.min(devicePixelRatio,2)
   stage.width=w*scale;stage.height=h*scale
@@ -75,12 +80,14 @@
   if(!loaded)return
   const top=runway.getBoundingClientRect().top
   const progress=clamp(-top/Math.max(1,runway.offsetHeight-h)/.84)
-  const p=reduce.matches?+(progress>.49):smooth(progress)
+  const elapsed=(performance.now()-start)/1250
+  const p=home?(reduce.matches?0:Math.max(smooth(-top/h),.76*(1-smooth(elapsed)))):reduce.matches?+(progress>.49):smooth(progress)
+  if(home&&!reduce.matches&&elapsed<1)request()
   dx=lerp(dx,tx,.16);dy=lerp(dy,ty,.16)
   const copy=1-smooth(p*3),labels=smooth((p-.68)/.32)
   hero.style.setProperty('--copy',copy)
   hero.style.setProperty('--labels',labels)
-  $('.intro').inert=$('.scrollcue').inert=copy<.1
+  if(!home) $('.intro').inert=$('.scrollcue').inert=copy<.1
   ctx.clearRect(0,0,w,h)
   if(p<1)for(const t of tiles){
    const depth=1/Math.max(.12,1-p*(.8+t.z*.56))
@@ -89,7 +96,7 @@
    const drift=t.loose?.052:0
    const x=cx+(t.u+t.a*(drift+p*.31))*size*depth+dx*(5+t.z*12)
    const y=cy+(t.v+t.b*(drift+p*.24))*size*depth+dy*(5+t.z*10)
-   const side=size*24/842*depth*(t.loose?.79:.974)
+   const side=size*24/842*depth*(t.loose?.79:home?1.065:.974)
    ctx.save();ctx.translate(x,y)
    ctx.rotate(t.a*(p*1.8+drift*3))
    ctx.globalAlpha=alpha*(t.loose?.64:.92+.08*t.z)*(1-smooth((t.v-.18)/.32))
@@ -124,9 +131,15 @@
   })
   if(Math.abs(tx-dx)+Math.abs(ty-dy)>.002)request()
  }
+ if(home){
+  home.onclick=()=>{start=performance.now();request()}
+  const sync=()=>{home.disabled=reduce.matches}
+  sync();reduce.addEventListener('change',sync)
+ }
  hero.addEventListener('pointermove',e=>{
   if(reduce.matches||e.pointerType==='touch')return
-  tx=e.clientX/w-.5;ty=e.clientY/h-.5;request()
+  const rect=stage.getBoundingClientRect()
+  tx=(e.clientX-rect.left)/w-.5;ty=(e.clientY-rect.top)/h-.5;request()
  })
  hero.addEventListener('pointerleave',()=>{tx=ty=0;request()})
  addEventListener('scroll',request,{passive:true})

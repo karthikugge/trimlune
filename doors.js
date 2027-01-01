@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s)
 const still=matchMedia('(prefers-reduced-motion:reduce)')
-if($('canvas')){
- const canvas=$('canvas'),ctx=canvas.getContext('2d')
+if($('.blue canvas')){
+ const canvas=$('.blue canvas'),ctx=canvas.getContext('2d')
  let turn=0,hover=false,last=-100
  canvas.parentElement.onpointerenter=()=>hover=true
  canvas.parentElement.onpointerleave=()=>hover=false
